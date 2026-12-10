@@ -1,0 +1,25 @@
+TABLERO D&D  (beta)
+===================
+
+ESPAÑOL
+- Windows: descomprime el .zip y abre TableroDnD.exe. Si Windows SmartScreen avisa
+  ("Windows protegió su PC"), pulsa "Más información" > "Ejecutar de todas formas"
+  (el ejecutable aún no está firmado digitalmente).
+- Linux: descomprime el .tar.gz y ejecuta ./TableroDnD (si hace falta: chmod +x TableroDnD).
+  Necesita una sesión gráfica con OpenGL 3.3 (X11 o XWayland).
+- No separes el ejecutable de la carpeta "assets".
+- Tus campañas y personajes se guardan junto al ejecutable (carpetas campanas/ y personajes/):
+  cópialas para hacer una copia de seguridad o al actualizar a una versión nueva.
+- F1 = ayuda del tablero · F2 = glosario de reglas · el idioma se cambia en el menú principal.
+
+ENGLISH
+- Windows: unzip and run TableroDnD.exe. If SmartScreen warns you, click "More info" > "Run anyway"
+  (the executable is not code-signed yet).
+- Linux: extract the .tar.gz and run ./TableroDnD (chmod +x TableroDnD if needed).
+  Requires OpenGL 3.3 (X11 or XWayland).
+- Keep the executable next to the "assets" folder.
+- Your campaigns and characters are saved next to the executable (campanas/ and personajes/ folders):
+  copy them to back up or when upgrading.
+- F1 = board help · F2 = rules glossary · change the language in the main menu.
+
+Licencias / Licenses: LICENCIAS-TERCEROS.md

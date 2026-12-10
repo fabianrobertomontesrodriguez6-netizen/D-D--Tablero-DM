@@ -1,0 +1,856 @@
+# GM rules glossary (English)
+# Based on the SRD 5.2.1 by Wizards of the Coast LLC, licensed CC-BY-4.0
+# (https://creativecommons.org/licenses/by/4.0/legalcode). Text paraphrased and condensed.
+# Entries ending with the line "(WoW 5e)" summarize, in our own words, rules from the unofficial
+# "World of Warcraft 5e" conversion (a fan work; Warcraft is a trademark of Blizzard
+# Entertainment). Where that conversion changes or renames a rule, its version takes precedence.
+# Ability names used throughout this file (WoW 5e): Strength, Agility (= Dexterity),
+# Stamina (= Constitution), Intelligence, Spirit (= Wisdom), Charisma.
+# Format: an entry starts with "@id | Category | Term" and runs until the next "@" line.
+
+# ===================== CONDITIONS =====================
+
+@estado | Conditions | Condition
+A temporary circumstance a creature experiences. Conditions don't stack: you either have one or you don't (exception: Exhaustion, which has levels).
+SRD conditions: Blinded, Charmed, Deafened, Exhaustion, Frightened, Grappled, Incapacitated, Invisible, Paralyzed, Petrified, Poisoned, Prone, Restrained, Stunned, Unconscious.
+Conditions added by WoW 5e: Bleeding, Burning, Chilled, Choking, Distracted, Scorched, Malfunctioned (devices) and Bloodied.
+
+@agarrado | Conditions | Grappled
+Speed 0 and can't increase.
+Disadvantage on attack rolls against any target other than the grappler.
+The grappler can drag or carry you when it moves, but every foot costs it 1 extra foot (unless you are Tiny or two or more sizes smaller than it).
+
+@apresado | Conditions | Restrained
+Speed 0 and can't increase.
+Attack rolls against you have Advantage; your attack rolls have Disadvantage.
+Disadvantage on Agility (Dexterity in classic D&D) saving throws.
+
+@asustado | Conditions | Frightened
+Disadvantage on ability checks and attack rolls while the source of fear is within line of sight.
+You can't willingly move closer to the source of fear.
+
+@aturdido | Conditions | Stunned
+You have the Incapacitated condition.
+You automatically fail Strength and Agility saving throws.
+Attack rolls against you have Advantage.
+
+@cansancio | Conditions | Exhaustion
+Cumulative: each time you receive it you gain 1 level. You die at level 6.
+D20 Tests: the roll is reduced by 2 × your Exhaustion level.
+Speed: reduced by 5 feet × your Exhaustion level.
+Each Long Rest removes 1 level; at level 0 the condition ends.
+
+Quick reference: 1 = −2 and −5 ft; 2 = −4 and −10 ft; 3 = −6 and −15 ft; 4 = −8 and −20 ft; 5 = −10 and −25 ft; 6 = death.
+
+@cegado | Conditions | Blinded
+You can't see and automatically fail any ability check that requires sight.
+Attack rolls against you have Advantage; your attack rolls have Disadvantage.
+
+@derribado | Conditions | Prone
+Your only movement options are to crawl or to spend half your Speed (round down) to stand up, ending the condition. With Speed 0 you can't stand.
+Disadvantage on your attack rolls.
+Attacks against you have Advantage if the attacker is within 5 feet; otherwise they have Disadvantage.
+
+@ensordecido | Conditions | Deafened
+You can't hear and automatically fail any ability check that requires hearing.
+
+@envenenado | Conditions | Poisoned
+Disadvantage on attack rolls and ability checks.
+
+@hechizado | Conditions | Charmed
+You can't attack the charmer or target it with damaging abilities or magical effects.
+The charmer has Advantage on ability checks to interact with you socially.
+
+@incapacitado | Conditions | Incapacitated
+You can't take any action, Bonus Action, or Reaction.
+Your Concentration is broken and you can't speak.
+If you're Incapacitated when you roll Initiative, you have Disadvantage on the roll.
+
+@inconsciente | Conditions | Unconscious
+You have the Prone and Incapacitated conditions and drop whatever you're holding (you stay Prone when it ends).
+Speed 0. Attacks against you have Advantage. You automatically fail Strength and Agility saving throws.
+Any attack that hits you from within 5 feet is a Critical Hit. You're unaware of your surroundings.
+
+@invisible | Conditions | Invisible
+Advantage on your Initiative roll if you're Invisible when you roll it.
+You aren't affected by effects that require their target to be seen unless the creator can somehow see you. Your gear is concealed too.
+Attacks against you have Disadvantage and your attacks have Advantage, except against a creature that can see you.
+
+@paralizado | Conditions | Paralyzed
+You have the Incapacitated condition. Speed 0.
+You automatically fail Strength and Agility saving throws.
+Attacks against you have Advantage; any hit from within 5 feet is a Critical Hit.
+
+@petrificado | Conditions | Petrified
+You (and nonmagical gear you wear or carry) turn into an inanimate substance, usually stone; your weight is multiplied by 10 and you stop aging.
+Incapacitated, Speed 0, attacks against you have Advantage, you fail Strength and Agility saves.
+Resistance to all damage and Immunity to the Poisoned condition.
+
+@maltrecho | Conditions | Bloodied
+A creature is Bloodied while it has half its Hit Points or fewer. It has no effect on its own but triggers some abilities.
+WoW 5e treats it as a condition: many abilities work differently against Bloodied targets.
+(WoW 5e)
+
+@sangrando | Conditions | Bleeding
+At the start of each of its turns the creature loses the Hit Points specified by the effect and leaves a blood trail.
+At the start of every round it can repeat a Stamina (Constitution in classic D&D) saving throw to end the effect.
+It also ends if the creature regains Hit Points equal to or greater than twice the bleed per round, or with an action and a DC 15 Spirit (Medicine) check by the creature or someone within 5 feet.
+Bloodless creatures may be immune, at the GM's discretion.
+(WoW 5e)
+
+@ardiendo | Conditions | Burning
+The creature takes 1d6 fire damage per round while alight (or as the ability specifies).
+It ends if the creature or someone within 5 feet uses an action to put out the flames, if it's submerged, if it gains the Chilled condition, or if it takes at least 3 cold damage.
+Replaces the SRD Burning hazard (1d4) when an effect calls for it.
+(WoW 5e)
+
+@helado | Conditions | Chilled
+Usually inflicted by cold/frost magic. The target's primary Speed is reduced by 10 feet until the start of the caster's next turn.
+Stacks when applied by different spells or abilities. If Speed drops to 0, the target is Restrained while it stays at 0 (ice coats its body).
+Every 3 points of fire damage taken remove one stack.
+(WoW 5e)
+
+@estrangulado | Conditions | Choking
+A breathing creature prevented from breathing by an attack (a choking grapple, the strangulate spell, etc.) is silenced: it can't speak or use Verbal components.
+It must succeed on a Stamina saving throw against DC 8 + the attacker's Proficiency Bonus + Strength modifier or instantly lose all its remaining breath.
+Once out of breath, it survives a number of rounds equal to its Stamina modifier (minimum 1); at the start of its next turn it drops to 0 HP (dying) or falls unconscious for 1 hour.
+A creature can normally hold its breath for rounds equal to its Stamina score. To choke an already Grappled target, the grappler spends all its movement to force the save (repeatable).
+(WoW 5e)
+
+@distraido | Conditions | Distracted
+Applies when a creature casting, channeling or concentrating on a spell takes damage or an effect that breaks its focus (storm, storm-tossed ship, a readied attack against it...).
+It must succeed on a Stamina saving throw or lose the spell (the mana spent is wasted).
+DC: 10 or half the damage taken, whichever is higher. If caused by an ability, that ability's DC (8 + proficiency + modifier); if caused by a spell, the spell DC.
+(WoW 5e)
+
+@chamuscado | Conditions | Scorched
+Usually inflicted by fire magic. Reduces the target's weapon damage by 2 (or, if inflicted by a hostile creature, by that creature's Proficiency Bonus).
+(WoW 5e)
+
+@averiado | Conditions | Malfunctioned
+A condition for devices (firearms, gadgets, explosives, constructs) after a failed activation. The device still works, but its malfunction rate doubles (minimum +1) and any further malfunction triggers a random mishap (d10: backfire, careen, delay, drained fuel, inefficient fueling, jam, etc.).
+Removed with 1 hour of work or at the end of a Short Rest by someone familiar with the device.
+(WoW 5e)
+
+# ===================== ACTIONS =====================
+
+@accion | Actions | Action
+On your turn you can take one action: Attack, Dash, Disengage, Dodge, Help, Hide, Influence, Magic, Ready, Search, Study or Utilize (or a special action from a feature).
+You can also move, take a Bonus Action if something grants one, one Reaction per round, and interact with one object for free.
+
+@atacar | Actions | Attack
+You make one attack roll with a weapon or an Unarmed Strike.
+As part of the action you can equip or unequip one weapon (draw, pick up, sheathe, drop), before or after the attack.
+If you have Extra Attack, you can move between attacks.
+In WoW 5e, each attack from a multiple-attack feature (Extra Attack, Haste...) counts as a separate "attack action" for strikes and shots.
+(WoW 5e)
+
+@correr | Actions | Dash
+You gain extra movement equal to your Speed (after modifiers) for the current turn. E.g. Speed 30 ft → up to 60 ft.
+You can use a special speed (Swim, Fly...) instead of your normal Speed.
+
+@destrabarse | Actions | Disengage
+Your movement doesn't provoke Opportunity Attacks for the rest of the current turn.
+
+@esquivar | Actions | Dodge
+Until the start of your next turn, attack rolls against you have Disadvantage if you can see the attacker, and you have Advantage on Agility saving throws.
+You lose the benefit if you're Incapacitated or your Speed is 0.
+
+@ayudar | Actions | Help
+Assist an ability check: choose one of your skill or tool proficiencies and a nearby ally; they have Advantage on their next check with it (before the start of your next turn).
+Assist an attack roll: distract an enemy within 5 feet; the next attack roll by an ally against it has Advantage (before the start of your next turn).
+It's also used to stabilize a creature at 0 HP with a DC 10 Spirit (Medicine) check (see "Stabilizing").
+
+@esconderse | Actions | Hide
+DC 15 Agility (Stealth) check while Heavily Obscured or behind Three-Quarters or Total Cover, and out of any enemy's line of sight.
+On a success you have the Invisible condition while hidden. Your check total is the DC to find you with Spirit (Perception).
+You stop being hidden if you make a sound louder than a whisper, an enemy finds you, you make an attack roll, or you cast a spell with a Verbal component.
+
+@influir | Actions | Influence
+You urge a monster to do something. The GM decides if it's willing (complies, no check), unwilling (refuses, no check) or hesitant (check required).
+Check by approach: Charisma (Deception, Performance, Intimidation or Persuasion) or Spirit (Animal Handling) for Beasts and Monstrosities.
+Default DC: 15 or the monster's Intelligence score, whichever is higher. Attitude: Advantage if Friendly, Disadvantage if Hostile. On a failure, wait 24 hours before trying the same urging again.
+
+@magia | Actions | Magic
+You cast a spell with a casting time of an action, or use a feature or magic item that requires a Magic action.
+If the casting time is 1 minute or longer, you must take the Magic action on each turn and maintain Concentration; if it breaks, the spell fails.
+WoW 5e has no spell slots: the cost is paid in mana (see "Mana Cost").
+(WoW 5e)
+
+@preparar_accion | Actions | Ready
+Choose a perceivable trigger and the action (or a move up to your Speed) you'll take in response. When it occurs, you can use your Reaction to do it, before the start of your next turn.
+Readying a spell: it's cast now (spending its resources/mana), must have a casting time of an action, and is released with your Reaction; holding it requires Concentration until your next turn. If Concentration breaks, the spell dissipates.
+
+@buscar | Actions | Search
+A Spirit (Wisdom in classic D&D) check to discern something not obvious:
+Medicine: a creature's ailment or cause of death. Perception: concealed creature or object. Insight: a creature's state of mind. Survival: tracks or food.
+
+@estudiar | Actions | Study
+An Intelligence check to recall or examine information:
+Arcana: spells, magic items, planes; Aberrations, Constructs, Elementals, Fey, Monstrosities.
+History: historical events, wars; Giants and Humanoids. Investigation: traps, ciphers, riddles.
+Nature: terrain, flora, weather; Beasts, Dragons, Oozes, Plants. Religion: deities, cults; Celestials, Fiends, Undead.
+
+@utilizar | Actions | Utilize
+You use an object that requires an action (or a second object interaction in the same turn).
+
+@interactuar_objeto | Actions | Interacting with Objects
+Once per turn you can interact with one object or feature of the environment for free during your move or action (open a door, pick up an item). A second interaction requires the Utilize action.
+Brief speech is free; a lengthy explanation or trying to persuade requires an action.
+
+@accion_adicional | Actions | Bonus Action
+A special action you can take only if a rule grants it. At most one per turn, on your turn, whenever you choose.
+In WoW 5e the Bonus Action is shared between off-hand fighting, casting a spell or using an item, and activating a strike/shot.
+(WoW 5e)
+
+@reaccion | Actions | Reaction
+A special action taken in response to a trigger, on your turn or someone else's. Only one until the start of your next turn.
+The Opportunity Attack is the Reaction available to every creature.
+
+@golpes_disparos | Actions | Strikes and Shots
+Abilities or spells that cost a Bonus Action and add an effect to the first successful attack (or several, as described).
+Using a strike prevents two-weapon fighting and off-hand natural attacks that turn. You can choose on each attack whether to apply the effect or hold it until it expires.
+"Shots" are strikes restricted to ranged weapons (e.g. enchanted arrows that add fel damage for 1 minute).
+(WoW 5e)
+
+@posturas | Actions | Stances
+Abilities or spells entered with an action or Bonus Action that grant a benefit while you're conscious and acting.
+They usually restrict movement (moving less than half your Speed, or constantly moving). You can benefit from only one stance at a time.
+(WoW 5e)
+
+# ===================== COMBAT =====================
+
+@iniciativa | Combat | Initiative
+At the start of combat everyone makes an Agility check; turns go from highest to lowest. The GM rolls once for each group of identical monsters.
+Initiative score (no roll): 10 + Agility modifier; +5 with Advantage, −5 with Disadvantage.
+
+@sorpresa | Combat | Surprise
+If a combatant is caught off guard by the start of combat (e.g. attacked by someone hidden), it is surprised and has Disadvantage on its Initiative roll.
+
+@turno_combate | Combat | Combat Turn
+On your turn: move up to your Speed (you can split movement before and after the action), one action, a Bonus Action if available, one free object interaction, and brief communication.
+A round lasts about 6 seconds. Combat ends when one side is defeated, flees, surrenders, or both agree to stop.
+
+@ataque_oportunidad | Combat | Opportunity Attack
+When a creature you can see leaves your reach using its movement, action, Bonus Action or Reaction, you can use your Reaction to make one melee attack (weapon or Unarmed Strike) just before it leaves.
+Not provoked by teleporting or by being moved without spending movement/an action (shoves, falls, explosions). Avoided with Disengage.
+
+@clase_armadura | Combat | Armor Class (AC)
+Target number for attack rolls. Base AC: 10 + Agility modifier. If a rule gives another base AC calculation (armor, Unarmored Defense...), you choose only one. A Shield adds +2.
+
+@cobertura | Combat | Cover
+Half (+2 to AC and Agility saves): another creature or object covers at least half of the target.
+Three-Quarters (+5 to AC and Agility saves): an object covers at least three-quarters.
+Total: can't be targeted directly by attacks or spells.
+Only applies if the attack comes from the other side; degrees don't add up, use the best.
+
+@critico | Combat | Critical Hit
+A natural 20 on an attack roll always hits, regardless of modifiers or AC.
+Damage: roll all of the attack's damage dice twice (including extra dice such as Sneak Attack) and add modifiers once.
+A natural 1 always misses.
+
+@ataques_distancia | Combat | Ranged Attacks
+Normal / long range: beyond normal range, Disadvantage; beyond long range, impossible.
+Making a ranged attack (weapon, spell or other) while within 5 feet of an enemy who can see you and isn't Incapacitated gives Disadvantage.
+
+@atacantes_ocultos | Combat | Unseen Attackers and Targets
+Attacking a target you can't see: Disadvantage (if it isn't where you aimed, you miss automatically).
+Attacking a target that can't see you: Advantage.
+If you were hidden, attacking reveals your location, hit or miss.
+
+@alcance | Combat | Reach
+A creature has a melee reach of 5 feet unless a rule says otherwise (the Reach weapon property adds 5 feet).
+
+@ataque_sin_armas | Combat | Unarmed Strike
+A blow with your body against a target within 5 feet. Choose one option:
+Damage: attack with Strength + proficiency; on a hit, Bludgeoning damage = 1 + Strength modifier.
+Grapple: the target succeeds on a Strength or Agility save (its choice) or has the Grappled condition. DC = 8 + Strength mod + Proficiency Bonus. Target no more than one size larger, and you need a free hand.
+Shove: same save and DC; on a failure you push it 5 feet away or knock it Prone. Target no more than one size larger.
+
+@agarrar | Combat | Grappling
+Usually started with an Unarmed Strike (see above). One hand (or body part) per grappled creature.
+Escape: as an action, the grappled creature makes a Strength (Athletics) or Agility (Acrobatics) check against the grapple's escape DC.
+It also ends if the grappler is Incapacitated, the distance exceeds its reach, or it lets go (no action).
+Moving with the grappled creature: every foot costs 1 extra foot, unless it's Tiny or two sizes smaller.
+
+@empujon | Combat | Shove
+Unarmed Strike option: Strength or Agility save against 8 + Strength mod + Proficiency Bonus; on a failure you push the target 5 feet away or knock it Prone. Target no more than one size larger.
+
+@atar | Combat | Tether
+You can tether another creature with rope, chain or similar to limit its movement without restraining or grappling it.
+With two tethered creatures, one can use the Shove option to pull the other closer (the same distance as a normal shove) instead of pushing it away.
+With a grappling hook: a successful ranged attack tethers the target, and your action next round pulls it closer.
+(WoW 5e)
+
+@absorber_derribo | Combat | Absorb Knockdown
+Optional rule: when mass, weight or center of gravity make knocking a creature Prone implausible (a giant, or a creature much larger than the attacker), the GM may swap the Agility save against being knocked down for a Strength save, and grant Advantage if circumstances justify it.
+(WoW 5e)
+
+@dano_atravesar | Combat | Cleaving Through Creatures
+Optional rule for hordes: when a melee attack reduces an undamaged creature to 0 HP, excess damage carries over to another creature within reach if the original attack roll would also hit it. Repeat while it keeps dropping undamaged creatures.
+(WoW 5e)
+
+@armas_improvisadas | Combat | Improvised Weapons
+Any object used as a weapon (or a weapon used in an unintended way). No Proficiency Bonus to the attack; 1d4 damage of an appropriate type; thrown, range 20/60 feet.
+If it resembles a real weapon, the GM can treat it as that weapon (a table leg as a Club).
+
+@combate_montado | Combat | Mounted Combat
+Mount: a willing creature at least one size larger than the rider. Mounting or dismounting costs half your Speed (creature within 5 feet).
+Controlled mount (trained): acts on your Initiative and can only Dash, Disengage or Dodge. Independent mount: keeps its own Initiative and acts as it wishes.
+If the mount is moved against its will, or you or it are knocked Prone: DC 10 Agility save or fall off, landing Prone within 5 feet.
+
+@combate_bajo_agua | Combat | Underwater Combat
+Melee weapon attack without a Swim Speed: Disadvantage, unless the weapon deals Piercing damage.
+Ranged weapon attack: automatically misses beyond normal range and has Disadvantage within it.
+Anything underwater has Resistance to Fire damage.
+
+@noquear | Combat | Knocking Out a Creature
+When you reduce a creature to 0 HP with a melee attack, you can leave it at 1 HP and Unconscious. It starts a Short Rest and wakes at its end, or earlier if it regains HP or someone takes an action to administer first aid with a DC 10 Spirit (Medicine) check.
+
+@tipos_dano | Combat | Damage Types
+Physical: bludgeoning, piercing, slashing. Elemental: acid, cold (frost/ice), fire, lightning. Magic: arcane, holy, shadow, fel, thunder. Others: poison, psychic. Mixed: concussive (half bludgeoning, half thunder).
+Classic D&D equivalents: arcane = force; holy = radiant; shadow = necrotic; fel = necrotic of demonic origin (new).
+Damage types have no rules of their own; they matter for Resistance, Vulnerability and Immunity.
+(WoW 5e)
+
+@clases_dano | Combat | Damage Classes
+Physical damage: bludgeoning, piercing, slashing. Elemental damage: acid, cold, fire, lightning. Magic damage: arcane, holy, shadow, thunder and fel.
+Many abilities (e.g. incorporeal resistance) refer to these classes. Mixed damage is split into its halves before applying resistances.
+(WoW 5e)
+
+@dano_arcano | Combat | Arcane Damage
+Pure magical energy in damaging form (arcane missile, spiritual weapon...). Replaces classic D&D force damage: anything that dealt force damage deals arcane damage.
+(WoW 5e)
+
+@dano_sagrado | Combat | Holy Damage
+Divine power (the Light) focused to harm or heal, such as crusader strike or holy light. Replaces radiant damage.
+Holy spells with the [healing] descriptor can, at the caster's choice, heal a living creature instead of harming it.
+(WoW 5e)
+
+@dano_sombra | Combat | Shadow Damage
+The opposite of the Light, drawn from dark beings such as the void lords (death coil, runic strike). Replaces necrotic damage.
+Shadow effects with [healing] can heal only undead and demons, and harm everything else.
+(WoW 5e)
+
+@dano_vil | Combat | Fel Damage
+New type: semi-sentient, destructive and corrupting magic fueled by demons and the Burning Legion (orb of annihilation, a fiend's explosive death). What would be demonic necrotic damage in D&D becomes fel.
+(WoW 5e)
+
+@dano_conmocion | Combat | Concussive Damage
+Mixed damage: half bludgeoning and half thunder, typical of explosives. Split the damage into its two halves before applying resistances.
+(WoW 5e)
+
+@descriptor_curacion | Combat | [Healing] Descriptor
+[Healing] spells that deal holy damage let the caster choose to heal a living creature or harm. Shadow-damage [healing] spells heal only undead or demons. Without the descriptor, they only harm.
+Spells that restore Hit Points never cost less than 1 mana point.
+(WoW 5e)
+
+@resistencia | Combat | Resistance
+Damage of that type is halved (round down). Multiple Resistances to the same damage count as one.
+
+@vulnerabilidad | Combat | Vulnerability
+Damage of that type is doubled. Multiple Vulnerabilities to the same damage count as one.
+
+@inmunidad | Combat | Immunity
+Immunity to a damage type: you take no damage of that type. Immunity to a condition: it doesn't affect you.
+
+@orden_dano | Combat | Order of Damage Application
+1st bonuses, penalties and multipliers; 2nd Resistance; 3rd Vulnerability.
+E.g. 28 fire, aura −5 → 23; Resistance → 11; Vulnerability → 22.
+Damage to multiple targets at once: roll once for all. Save for "half damage": half, rounded down.
+
+@umbral_dano | Combat | Damage Threshold
+A creature or object with a damage threshold has Immunity to any hit or effect whose damage doesn't equal or exceed it; if it does, it takes all the damage. E.g. threshold 10 → 9 damage does nothing, 11 damage applies in full.
+
+@romper_objetos | Combat | Breaking Objects
+Object AC: 11 cloth/paper/rope; 13 crystal/glass/ice; 15 wood; 17 stone; 19 iron/steel; 21 mithral; 23 adamantine (in WoW, also arcanite).
+HP (fragile/resilient): Tiny 2 (1d4)/5 (2d4); Small 3 (1d6)/10 (3d6); Medium 4 (1d8)/18 (4d8); Large 5 (1d10)/27 (5d10). Huge or larger objects: split into sections.
+Objects have Immunity to Poison and Psychic damage and fail all saving throws. Very fragile objects break automatically with Attack or Utilize.
+
+@entrenamiento_armaduras | Combat | Armor Training
+Wearing Light, Medium or Heavy armor without training: Disadvantage on any D20 Test involving Strength or Agility, and you can't cast spells. Using a Shield without training: no AC bonus.
+
+# ===================== TESTS AND ROLLS =====================
+
+@prueba_d20 | Tests and Rolls | D20 Test
+Covers ability checks, attack rolls and saving throws: d20 + ability modifier + Proficiency Bonus (if applicable) + other modifiers, against a DC or AC.
+The GM decides when a roll is warranted.
+
+@caracteristicas | Tests and Rolls | Ability Scores
+Six abilities: Strength (Str), Agility (Agi; Dexterity in classic D&D), Stamina (Sta; Constitution), Intelligence (Int), Spirit (Spi; Wisdom) and Charisma (Cha).
+Modifier = (score − 10) / 2, rounded down: 1 → −5; 8-9 → −1; 10-11 → +0; 12-13 → +1; 14-15 → +2; 16-17 → +3; 18-19 → +4; 20 → +5.
+WoW 5e offers two generation methods: Focus and Foible (one score at 18, one at 8, the rest at 10 plus 16 points to distribute) and Heroic Roll (2d6 + 6 per score).
+(WoW 5e)
+
+@habilidades | Tests and Rolls | Skills
+Strength: Athletics. Agility: Acrobatics, Sleight of Hand, Stealth.
+Intelligence: Arcana, History, Investigation, Nature, Religion.
+Spirit: Animal Handling, Insight, Medicine, Perception, Survival.
+Charisma: Deception, Intimidation, Performance, Persuasion.
+Proficiency in a skill adds your Proficiency Bonus to related checks.
+
+@prueba_caracteristica | Tests and Rolls | Ability Check
+A D20 Test representing the use of an ability (and possibly a skill or tool) to overcome a challenge, against a DC.
+Contests: both roll and the higher result wins; on a tie, the situation stays as it was.
+
+@clase_dificultad | Tests and Rolls | Difficulty Class (DC)
+Target number for ability checks and saving throws.
+Very easy 5 · Easy 10 · Medium 15 · Hard 20 · Very hard 25 · Nearly impossible 30.
+
+@tirada_salvacion | Tests and Rolls | Saving Throw
+An attempt to evade or resist a threat: d20 + ability modifier + proficiency if proficient in that save. Made only when a rule calls for it; you can choose to fail on purpose.
+A creature lacking the required ability score automatically fails.
+
+@tirada_ataque | Tests and Rolls | Attack Roll
+d20 + modifier (Strength for melee, Agility for ranged or Finesse, spellcasting ability for spells) + proficiency; hits if it equals or exceeds AC. Natural 20 = Critical Hit; natural 1 = miss.
+
+@ventaja | Tests and Rolls | Advantage
+Roll 2d20 and use the higher. Multiple instances don't stack; Advantage and Disadvantage on the same roll cancel out (regardless of how many of each).
+
+@desventaja | Tests and Rolls | Disadvantage
+Roll 2d20 and use the lower. Multiple instances don't stack; Advantage and Disadvantage cancel out.
+
+@competencia | Tests and Rolls | Proficiency Bonus
+Added to D20 Tests with skills, tools, weapons or saves you're proficient in; never more than once per roll.
+By level: 1-4 → +2; 5-8 → +3; 9-12 → +4; 13-16 → +5; 17-20 → +6.
+In WoW 5e the bonus also sets how many cantrips you know.
+(WoW 5e)
+
+@pericia | Tests and Rolls | Expertise
+For a skill (or tool) with Expertise, your Proficiency Bonus is doubled. You can't have Expertise twice in the same thing.
+
+@percepcion_pasiva | Tests and Rolls | Passive Perception
+10 + total Spirit (Perception) bonus; +5 with Advantage, −5 with Disadvantage. The GM uses it to see if someone notices something without rolling.
+
+@inspiracion_heroica | Tests and Rolls | Heroic Inspiration
+If you have it, you can expend it to reroll any die immediately after rolling it, and you must use the new roll. You can hold only one: if you gain another, it's lost unless you give it to a player character who lacks it.
+
+@cd_conjuros | Tests and Rolls | Spell Save DC and Spell Attack
+Spell save DC = 8 + spellcasting ability modifier + Proficiency Bonus.
+Spell attack bonus = spellcasting ability modifier + Proficiency Bonus.
+Ability DC: 8 + proficiency + the listed ability's modifier.
+
+@redondear | Tests and Rolls | Round Down
+When dividing or multiplying, always round down (even for .5 or more) unless a rule says otherwise.
+
+# ===================== MOVEMENT AND ENVIRONMENT =====================
+
+@velocidad | Movement and Environment | Speed
+How far you can move on your turn. You can split it before and after your action.
+With multiple speeds (walk, swim, climb, fly, burrow) you can switch: subtract the distance already moved from the new speed. E.g. walk 30 ft and fly 40 ft → fly 10, walk 10, fly 20.
+If an effect changes your Speed, it changes all your special speeds by the same amount.
+
+@terreno_dificil | Movement and Environment | Difficult Terrain
+Every foot costs 1 extra foot (5 feet of Difficult Terrain cost 10 feet). Doesn't stack.
+Examples: a creature that isn't Tiny or your ally; furniture sized for you; rubble, ice, undergrowth, deep snow; liquid between shin and waist deep; a narrow opening; a slope of 20 degrees or more.
+
+@moverse_entre_criaturas | Movement and Environment | Moving Around Other Creatures
+You can move through the space of an ally, an Incapacitated creature, a Tiny creature, or a creature two sizes larger or smaller than you. Another creature's space is Difficult Terrain unless it's your ally or Tiny.
+You can't willingly end a move in an occupied space; if you end your turn there, you have the Prone condition (unless you're Tiny or larger than the other creature).
+
+@tirarse_suelo | Movement and Environment | Dropping Prone
+On your turn you can drop Prone without using an action or movement (not if your remaining Speed is 0). Standing up costs half your Speed.
+
+@arrastrarse | Movement and Environment | Crawling
+Each foot costs 1 extra foot (2 extra feet in Difficult Terrain).
+
+@trepar | Movement and Environment | Climbing
+Each foot costs 1 extra foot (2 extra feet in Difficult Terrain), unless you have a Climb Speed. Slippery surfaces or few handholds: DC 15 Strength (Athletics) at the GM's discretion.
+
+@nadar | Movement and Environment | Swimming
+Each foot costs 1 extra foot (2 extra feet in Difficult Terrain), unless you have a Swim Speed. Rough water: DC 15 Strength (Athletics) at the GM's discretion.
+
+@salto_longitud | Movement and Environment | Long Jump
+With a 10-foot running start you leap up to a number of feet equal to your Strength score; standing, half that. Each foot jumped costs movement.
+Landing in Difficult Terrain: DC 10 Agility (Acrobatics) or fall Prone. Clearing an obstacle up to a quarter of the jump's distance: DC 10 Strength (Athletics).
+
+@salto_altura | Movement and Environment | High Jump
+With a 10-foot running start you leap 3 + Strength modifier feet (minimum 0); standing, half that. Each foot costs movement.
+You can reach up to the jump height + 1.5 times your height.
+
+@volar | Movement and Environment | Flying
+With a Fly Speed you stay aloft until you land, fall or die. You fall if you have the Prone or Incapacitated condition or your Fly Speed drops to 0, unless you can hover.
+
+@velocidades_especiales | Movement and Environment | Special Speeds
+Burrow Speed: move through sand, earth, mud or ice (not solid rock without a trait).
+Swim / Climb Speed: swim or climb without the extra cost.
+Fly Speed: see "Flying".
+
+@teletransporte | Movement and Environment | Teleportation
+You disappear and reappear elsewhere without crossing the space between. It doesn't expend movement (unless stated) and never provokes Opportunity Attacks. Your gear comes with you, but not creatures you touch unless the effect says so. If the destination is occupied, you appear in the nearest unoccupied space of your choice.
+
+@movimiento_incorporeo | Movement and Environment | Incorporeal
+The Warcraft universe has no Ethereal Plane: all "ethereal" movement becomes incorporeal movement.
+Incorporeal creatures have Resistance to physical and elemental damage (not magic damage: arcane, holy, fel, shadow and thunder).
+They can pass through solid objects (as Difficult Terrain) but take 5 (1d10) arcane damage if they end their turn inside one. They are naturally invisible, but not naturally silent.
+They can't attack corporeal creatures or cast spells, but can interact with force effects (pushing, force spells or weapons), which also block their passage.
+(WoW 5e)
+
+@caidas | Movement and Environment | Falling
+1d6 Bludgeoning damage per 10 feet fallen, up to 20d6; you land Prone unless you avoid the damage.
+Falling into water: as a Reaction, DC 15 Strength (Athletics) or Agility (Acrobatics) to dive in; on a success, half damage.
+
+@asfixia | Movement and Environment | Suffocation
+You can hold your breath for 1 + Stamina modifier minutes (minimum 30 seconds). Out of breath or drowning, you gain 1 Exhaustion level at the end of each of your turns. When you can breathe again, you lose all those levels.
+For suffocation caused by attacks in combat, see the Choking condition (WoW 5e).
+
+@deshidratacion | Movement and Environment | Dehydration
+Water per day: Tiny 1/4 gallon; Small and Medium 1 gallon; Large 4 gallons; Huge 16 gallons; Gargantuan 64 gallons.
+Drinking less than half: 1 Exhaustion level at the end of the day; it can't be removed until the creature drinks the full daily amount.
+
+@desnutricion | Movement and Environment | Malnutrition
+Food per day: Tiny 1/4 lb; Small and Medium 1 lb; Large 4 lb; Huge 16 lb; Gargantuan 64 lb.
+Eating less than half: DC 10 Stamina save or 1 Exhaustion level. After 5 days without food, 1 automatic level at the end of the fifth day and another each further day. Can't be removed until the creature eats the full amount.
+
+@fuego_peligro | Movement and Environment | Burning (Hazard)
+A burning creature or object takes 1d4 Fire damage at the start of each of its turns. As an action you can put yourself out by dropping Prone and rolling; it also ends if doused, submerged or smothered.
+WoW 5e also uses the Burning condition (1d6 per round) for effects that call for it.
+
+@luz_brillante | Movement and Environment | Bright Light
+Normal illumination: you see normally.
+
+@luz_tenue | Movement and Environment | Dim Light
+Shadows, twilight, the edge of a torch's light. Creates a Lightly Obscured area.
+
+@oscuridad | Movement and Environment | Darkness
+Moonless night, unlit interior, magical darkness. Creates a Heavily Obscured area.
+
+@ligeramente_oscuro | Movement and Environment | Lightly Obscured
+Dim Light, patchy fog, moderate foliage. Disadvantage on Spirit (Perception) checks that rely on sight.
+
+@muy_oscuro | Movement and Environment | Heavily Obscured
+Darkness, heavy fog, dense foliage. Trying to see something there, you have the Blinded condition.
+
+@vision_oscuridad | Movement and Environment | Darkvision
+Within its range you see in Dim Light as if it were Bright Light, and in Darkness as if it were Dim Light (only in shades of gray).
+
+@vision_ciega | Movement and Environment | Blindsight
+Within its range you perceive without sight: you see anything not behind Total Cover, even while Blinded or in Darkness, including Invisible creatures.
+
+@sentir_vibraciones | Movement and Environment | Tremorsense
+You pinpoint moving creatures and objects within range if you and they touch the same surface or liquid. It can't detect anything airborne and isn't a form of sight.
+
+@vision_verdadera | Movement and Environment | Truesight
+Within its range you see through normal and magical Darkness, see Invisible creatures and objects, visual illusions appear transparent (you succeed on saves against them), and you discern the true form of anything magically transformed. You also perceive incorporeal creatures (in classic D&D, into the Ethereal Plane).
+
+@tamano_espacio | Movement and Environment | Size and Space
+Tiny: 2.5 × 2.5 ft (4 per square). Small and Medium: 5 × 5 ft (1 square). Large: 10 × 10 ft (2×2 squares). Huge: 15 × 15 ft (3×3). Gargantuan: 20 × 20 ft (4×4).
+
+@capacidad_carga | Movement and Environment | Carrying Capacity
+Carry / drag, lift or push: Tiny Str × 7.5 lb / × 15 lb; Small and Medium Str × 15 lb / × 30 lb; Large Str × 30 / × 60 lb; Huge Str × 60 / × 120 lb; Gargantuan Str × 120 / × 240 lb.
+While dragging, lifting or pushing more than you can carry, your Speed can be no more than 5 feet.
+
+@ritmo_viaje | Movement and Environment | Travel Pace
+Fast: 400 ft/min, 4 mph, 30 miles/day; Disadvantage on Spirit (Perception or Survival) and Agility (Stealth).
+Normal: 300 ft/min, 3 mph, 24 miles/day; Disadvantage on Agility (Stealth).
+Slow: 200 ft/min, 2 mph, 18 miles/day; Advantage on Spirit (Perception or Survival).
+Mounted travelers can go twice as far for 1 hour (then the mounts need rest). A good road raises the maximum pace one step; a member at half Speed or less forces a Slow pace.
+
+@terreno_viaje | Movement and Environment | Travel Terrain (Maximum Pace)
+Fast: Arctic (with skis or similar gear), Grassland. Normal: Coastal, Desert, Forest, Hill, Underdark, Urban. Slow: Mountain, Swamp. Waterborne: depends on the vehicle.
+Special movement: mph = Speed ÷ 10; miles/day = mph × hours traveled (typically 8); Fast × 1⅓, Slow × ⅔. Flying or ignoring Difficult Terrain always allows a Fast pace.
+
+@viaje_largo | Movement and Environment | Extended Travel (Forced March)
+At the end of each hour of travel beyond 8 hours: Stamina save, DC 10 + 1 per extra hour, or gain 1 Exhaustion level.
+
+@espacio_ocupado | Movement and Environment | Occupied / Unoccupied Space
+A space is occupied if a creature is in it or it's completely filled with objects; otherwise it's unoccupied.
+
+@derrumbe | Movement and Environment | Collapsing Buildings
+A collapsing structure affects creatures within half its height: Agility save or take 5d6 Bludgeoning, fall Prone and be buried (escape: action and DC 20 Strength (Athletics)). On a success, half damage and neither Prone nor buried.
+(WoW 5e)
+
+# ===================== MAGIC =====================
+
+@conjuro | Magic | Spell
+A magical effect with a level (0 to 9), casting time, range, components and duration. In WoW 5e spells are paid with mana instead of spell slots and must be prepared (see "Mana").
+(WoW 5e)
+
+@truco | Magic | Cantrip
+A level 0 spell. It costs no mana (in classic D&D, no spell slot). In WoW 5e you can know a number of cantrips equal to your Proficiency Bonus.
+(WoW 5e)
+
+@ritual | Magic | Ritual
+A prepared spell with the Ritual tag can be cast as a Ritual: it takes 10 minutes longer and spends no resources (no spell slot or mana). It can't be cast at a higher level as a Ritual.
+
+@componentes | Magic | Spell Components
+Verbal (V): spoken words; impossible if you can't speak (e.g. Choking or silenced).
+Somatic (S): gestures; requires a free hand (can be the hand holding the focus).
+Material (M): specific materials; a Spellcasting Focus or Component Pouch replaces them unless they have a listed cost or are consumed.
+
+@canalizador | Magic | Spellcasting Focus
+An object (orb, wand, holy symbol, totem...) some classes can use in place of Material components that have no cost and aren't consumed.
+
+@concentracion | Magic | Concentration
+Some effects require Concentration; if it breaks, they end. You can end it at any time (no action).
+It breaks when you start another Concentration effect, become Incapacitated or die.
+Taking damage: Stamina save, DC 10 or half the damage (whichever is higher; SRD maximum 30). WoW 5e handles this with the Distracted condition.
+Concentration (Partial), WoW 5e: these spells can be maintained alongside another Concentration spell, even another Partial one.
+(WoW 5e)
+
+@ataque_conjuro | Magic | Spell Attack
+An attack roll made as part of a spell or other magical effect: spellcasting modifier + proficiency.
+
+@areas_efecto | Magic | Areas of Effect
+Shapes: Cone, Cube, Cylinder, Emanation, Line and Sphere. All have a point of origin; a location is excluded if every straight line from the origin to it is blocked by Total Cover.
+If the creator places the area at an unseen point behind an obstruction, the origin moves to the near side of the obstruction.
+
+@cilindro | Magic | Cylinder (Area)
+Extends from the center of its top or bottom circle. The effect states radius and height. The origin is included.
+
+@cono | Magic | Cone (Area)
+Extends from the origin in a chosen direction; its width at any point equals the distance from the origin (15 feet away, it's 15 feet wide). The origin isn't included unless the creator wishes.
+
+@cubo | Magic | Cube (Area)
+The origin lies anywhere on one face; the effect states the side length. The origin isn't included unless the creator wishes.
+
+@emanacion | Magic | Emanation (Area)
+Extends in every direction from a creature or object and moves with it (unless instantaneous or stationary). The origin isn't included unless the creator wishes.
+
+@esfera | Magic | Sphere (Area)
+Extends outward in all directions from the origin; the effect states the radius. The origin is included.
+
+@linea | Magic | Line (Area)
+A straight path from the origin with the stated length and width. The origin isn't included unless the creator wishes.
+
+@mana | Magic | Mana
+Replaces spell slots. When you gain spellcasting, you gain a mana point pool = 2 × your spellcasting ability score + your caster level.
+E.g. a mage with Intelligence 16 and caster level 5 → 37 mana.
+Casting a spell spends its cost; if you don't have enough, the spell fails (unless it costs 0, or you use "Mana-Less Casting"). Fiends always have a mana pool (using their highest mental ability).
+(WoW 5e)
+
+@coste_mana | Magic | Mana Cost
+The highest-level spell you can access costs 16 mana. Each level below costs 3 less, to a minimum equal to the spell's level. Cantrips cost no mana.
+E.g. caster level 5 (access to level 3): level 3 = 16, level 2 = 13, level 1 = 10. Caster level 13 (access to level 7): 7th = 16, 6th = 13, 5th = 10, 4th = 7, 3rd = 4, 2nd = 2, 1st = 1.
+Spells of 7th, 8th and 9th level can't be cast again until after a Short Rest, regardless of remaining mana. Spells that restore HP never cost less than 1.
+(WoW 5e)
+
+@nivel_lanzador | Magic | Caster Level
+Sets the highest spell level you can access: caster levels 1/3/5/7/9/11/13/15/17 → spell levels 1/2/3/4/5/6/7/8/9 (maximum = caster level ÷ 2, rounded up).
+Full casters (mage, priest...) gain 1 caster level per class level; half casters (paladin, hunter, subtlety rogue) 0.5 per level, rounded up. Hunters start casting at level 2.
+Multiclassing: add caster levels from all classes; a single mana pool; each class's list can be cast only up to that list's maximum level.
+(WoW 5e)
+
+@conjuros_preparados | Magic | Prepared Spells
+You can prepare a number of spells equal to your caster level + spellcasting ability modifier, of any level you can access. "Always prepared" spells don't count against the limit.
+Ways to gain spells: at level 1 (starting book), 2 spells each level gained, copying from books or scrolls, research (downtime), or tutelage from another caster or a powerful being.
+(WoW 5e)
+
+@libro_conjuros | Magic | Spellbook
+In WoW 5e every caster needs a "book" or equivalent: alchemist (formula book), death knight (runeblade), druid and hunter (idol; totem for shadow hunters), mage (spellbook), paladin and priest (libram), shaman (master totem), warlock (grimoire).
+Scribing a new spell: 2 hours and 50 gp (or 2 Infusion Points) per level; cantrip 1 hour and 25 gp. Copying from your own book to another: 1 hour and 10 gp per level.
+Variant: spell tattoos (your body is the book; each failed Death Saving Throw may destroy one).
+(WoW 5e)
+
+@potenciar_conjuro | Magic | Heightening Spells
+You can cast a lower-level spell as if it were a higher level by paying more mana, as long as your caster level grants access to that level. Usually each extra level costs 1 more mana point.
+(WoW 5e)
+
+@conjuros_favoritos | Magic | Favored Spells
+Some features and items make a spell favored: it costs 2 less mana (minimum 0).
+(WoW 5e)
+
+@recuperar_mana | Magic | Regaining Mana
+Rest: you regain mana equal to your spellcasting modifier for every hour without casting spells, and the same per Short Rest. A Long Rest (full night) restores it all.
+Class invocations (the mage's Invocation, the priest's Desperate Prayer...) restore mana; unless stated otherwise, only one active restoration per hour.
+Fonts of power: within 30 feet of a ley line intersection, moonwell or mana fountain, hourly regeneration increases by 50% (minimum +1).
+Rest variants: Epic Heroism (regain every 5 minutes, all after 1 hour) and Gritty Realism (every 4 hours without casting).
+(WoW 5e)
+
+@extraer_mana | Magic | Mana Tap
+As an action you drink a mana potion, drink from a mana fountain, bathe in a moonwell or use a special spell: you regain as much as 1 hour of rest, or the amount the source lists (e.g. the warlock's life tap).
+(WoW 5e)
+
+@sifon_mana | Magic | Mana Siphoning (Vampirism)
+A frowned-upon variant of mana tap: touching another creature, each action you regain as much as a mana tap and the target loses double that while it has mana to give.
+The target must be helpless, willing, or dead for no more than 1 hour; if helpless but alive, it makes contested Stamina saving throws. A creature can't be siphoned more than once per 24 hours. It may have corrupting effects (addiction, marks; from fiends, fel influence).
+(WoW 5e)
+
+@lanzar_sin_mana | Magic | Mana-Less Casting
+You can try to cast a spell without enough mana: Stamina saving throw, DC 20 + spell level, with a penalty equal to half the mana you are below 0.
+Success: the spell is cast and its cost is still deducted (the pool can go negative). Failure: you gain 1 Exhaustion level, which only goes away once your mana is full again.
+(WoW 5e)
+
+@abstinencia | Magic | Arcane Withdrawal
+Optional rule: arcane (and fel) magic is addictive. An addict must meditate 30 minutes per day (automatic with Spirit 11+, otherwise DC 10 Spirit save); if not, they have Disadvantage on saves against magic, spell attack rolls have Advantage against them, and their maximum mana drops by 1.
+Actively restoring mana (fountains, potions, siphoning) removes the penalties and suspends withdrawal for days equal to their Stamina modifier. At 0 maximum mana they become a mindless mana-addicted "wretched".
+(WoW 5e)
+
+@conjuros_renombrados | Magic | Renamed Spells
+Magic Missile → Arcane Missile; Ray of Frost → Frost Bolt; Sacred Flame → Smite; Delayed Blast Fireball → Pyroblast (modified); Magic Jar → Possession (modified); Mordenkainen's Sword → Arcane Sword.
+Spells named after their inventor drop the name (Bigby's Hand → Hand; Evard's Black Tentacles → Black Tentacles).
+(WoW 5e)
+
+@ilusiones | Magic | Illusions
+An illusion manifested in a location is insubstantial and weightless, but seems affected by the environment (casts shadows, moves in the wind, echoes) unless the effect says otherwise.
+
+@sintonizacion | Magic | Attunement
+Some magic items require a bond (formed during a Short Rest) before their properties can be used. At most 3 attuned items at once.
+WoW 5e also has greater attunement items (only one), which scale with your level (see "Infusion").
+(WoW 5e)
+
+@maldiciones | Magic | Curses
+The effect that confers the curse defines what it does. Removed by Remove Curse, Greater Restoration or other magic that says so.
+
+@telepatia | Magic | Telepathy
+Mental communication with a creature within range; no shared language needed, but the other must understand at least one language. No need to see it, and no action to start or end. It ends if either is Incapacitated, the creature leaves range, or the telepath contacts another creature.
+
+@cambio_forma | Magic | Shape-Shifting
+The effect (Wild Shape, Polymorph...) says what happens. Unless stated otherwise, conditions, spells and curses carry over between forms. If you die, you revert to your true form.
+
+@efecto_magico | Magic | Magical Effect
+An effect is magical if it's created by a spell, a magic item, or a phenomenon a rule labels as magical.
+
+# ===================== REST AND HEALTH =====================
+
+@puntos_golpe | Rest and Health | Hit Points (HP)
+Measure how hard something is to kill or destroy. Damage reduces them and healing restores them; never above the maximum or below 0. Healing beyond the maximum is lost.
+
+@pg_temporales | Rest and Health | Temporary Hit Points
+Lost first when you take damage. They don't stack: if you gain more, choose to keep the old or the new ones.
+They aren't Hit Points or healing (they don't wake you at 0 HP). They last until depleted or until a Long Rest.
+
+@dados_golpe | Rest and Health | Hit Point Dice
+During a Short Rest you can spend Hit Dice: roll each die + Stamina modifier (minimum 1) and regain that total. All are regained on a Long Rest.
+
+@descanso_corto | Rest and Health | Short Rest
+1 hour of nothing more strenuous than reading, talking, eating or standing watch. Requires at least 1 HP.
+Benefits: spend Hit Dice and recharge Short Rest features. In WoW 5e you also regain mana equal to your spellcasting modifier and can cast 7th-9th level spells again.
+Interrupted (no benefit) if Initiative is rolled, a spell other than a cantrip is cast, or damage is taken.
+(WoW 5e)
+
+@descanso_largo | Rest and Health | Long Rest
+At least 8 hours: 6 of sleep (Unconscious) and up to 2 of light activity. Requires at least 1 HP; you can't start another until 16 hours later.
+Benefits: all HP and Hit Dice; reduced HP maximum and ability scores return to normal; −1 Exhaustion level; features recharge. In WoW 5e you regain all mana.
+Interrupted by rolling Initiative, casting a non-cantrip spell, taking damage, or 1 hour of physical exertion. If you rested at least 1 hour, you get a Short Rest; you can resume, adding 1 hour per interruption.
+(WoW 5e)
+
+@curacion | Rest and Health | Healing
+Regaining HP via magic, potions or rest. Regained HP are added to your current total up to the maximum. In WoW 5e, holy light spells (and shadow ones for undead) with [healing] can heal or harm.
+(WoW 5e)
+
+@cero_pg | Rest and Health | Dropping to 0 Hit Points
+A monster dies at 0 HP (the GM may treat it like a character). A character at 0 HP is Unconscious and makes Death Saving Throws until it regains HP or becomes Stable.
+
+@muerte_instantanea | Rest and Health | Instant Death
+You die if damage reduces you to 0 HP and the remaining damage equals or exceeds your HP maximum (e.g. max 12, at 6 HP you take 18 → 12 left over → death). You also die if your HP maximum reaches 0.
+
+@salvacion_muerte | Rest and Health | Death Saving Throw
+When you start your turn at 0 HP, roll 1d20 (no modifiers): 10 or higher is a success; lower, a failure. Three successes: Stable. Three failures: you die. Both reset when you regain HP or become Stable.
+Natural 1 = two failures. Natural 20 = regain 1 HP.
+Damage while at 0 HP = one failure (two on a Critical Hit); if the damage equals or exceeds your HP maximum, you die.
+
+@estabilizar | Rest and Health | Stabilizing a Creature
+Use the Help action and a DC 10 Spirit (Medicine) check to stabilize a creature at 0 HP. Stable: no Death Saving Throws but still Unconscious; regains 1 HP after 1d4 hours. Taking damage makes it unstable again.
+
+@muerto | Rest and Health | Dead
+A dead creature has no HP and can't regain them without magic that revives it. The soul can refuse. It returns with any conditions, diseases and curses it had, one fewer Exhaustion level, and no attunements.
+
+@resurreccion | Rest and Health | Resurrection
+In WoW 5e reviving is possible but costly (important NPCs usually stay dead). Requirements: an intact corpse for Revivify and Raise Dead (missing limbs aren't restored; without a head, it fails); a free soul (not trapped or animated as undead); willingness to return; expensive components.
+Resurrection sickness: −4 to attack rolls, saving throws and ability checks; reduced by 1 per Long Rest.
+Intelligent undead (Forsaken) can be revived with the normal spells; Resurrection heightened to level 9 can restore them to life.
+(WoW 5e)
+
+@inmortales | Rest and Health | Immortals and Outsiders
+Celestials, fiends, undead and fey don't age. Outsiders (demons, celestials) only truly die on their native plane or if physically brought over (gate, plane shift); otherwise they re-form. That's why they're usually banished or imprisoned. Slain fey re-form in the Emerald Dream.
+(WoW 5e)
+
+# ===================== GENERAL TERMS =====================
+
+@clases_renombradas | General Terms | Renamed Classes
+Classic D&D equivalents: Cleric → Priest; Fighter → Warrior; Ranger → Hunter; Sorcerer → Warlock (the WoW warlock is the classic D&D sorcerer).
+WoW 5e classes: Alchemist, Death Knight, Druid, Hunter, Mage, Monk, Paladin, Priest, Rogue, Shaman, Tinker, Warlock and Warrior.
+(WoW 5e)
+
+@rareza | General Terms | Item Rarity
+Common, Uncommon, Rare, Epic (replaces Very Rare), Legendary and Artifact.
+(WoW 5e)
+
+@al_dia | General Terms | Per Day
+Something usable "X times per day" recharges when you finish a Long Rest.
+
+@aliado_enemigo | General Terms | Ally and Enemy
+Ally: a member of your party, a friend, someone fighting on your side, or as the GM designates. Enemy: someone fighting you, intending to harm you, or as the GM designates.
+
+@actitud | General Terms | Attitude
+A monster's starting attitude toward a PC: Friendly (Advantage on checks to influence it), Indifferent (default) or Hostile (Disadvantage).
+
+@criatura | General Terms | Creature and Creature Type
+Any being in the game, including PCs. Types: Aberration, Beast, Celestial, Construct, Dragon, Elemental, Fey, Fiend, Giant, Humanoid, Monstrosity, Ooze, Plant and Undead. They have no rules of their own, but other rules refer to them.
+
+@tamano | General Terms | Size
+Tiny, Small, Medium, Large, Huge, Gargantuan. Determines a creature's space in combat and an object's HP. See "Size and Space".
+
+@monstruo_pnj | General Terms | Monster and NPC
+Monster: any creature the GM controls, even a kindly one. NPC: a monster with a personal name and distinct personality.
+
+@valor_desafio | General Terms | Challenge Rating (CR)
+Summarizes the threat a monster poses to a group of four characters. CR above the party's level: likely dangerous; below: probably not much of a threat. Party size and circumstances can change this a lot.
+
+@puntos_experiencia | General Terms | Experience Points (XP)
+Earned by overcoming challenges and completing adventures; reaching certain thresholds raises a character's level.
+
+@alineamiento | General Terms | Alignment
+A combination of morality (good, neutral, evil) and attitude toward order (lawful, neutral, chaotic): nine combinations (LG, NG, CG, LN, N, CN, LE, NE, CE).
+
+@objetivo | General Terms | Target
+The creature or object an attack roll targets, that must make a saving throw, or that receives an effect.
+
+@efectos_simultaneos | General Terms | Simultaneous Effects
+If several things happen at the same time on a turn, the person whose turn it is (player or GM) decides the order.
+
+@objeto | General Terms | Object
+A discrete, inanimate item. Structures (buildings) are made of several objects. See "Breaking Objects".
+
+# ===================== WOW 5E =====================
+
+@wow_convenciones | WoW 5e | WoW 5e Conversion: Summary
+Renamed abilities: Dexterity → Agility, Wisdom → Spirit, Constitution → Stamina.
+Magic uses mana and prepared spells instead of spell slots. New damage types (arcane, holy, shadow, fel, concussive). Ethereal becomes incorporeal. "Very Rare" rarity becomes "Epic".
+Renamed classes: Priest, Warrior, Hunter, Warlock (see "Renamed Classes").
+(WoW 5e)
+
+@locura | WoW 5e | Madness (Whispers of the Old Gods)
+Optional rule. On a test of sanity: Spirit or Charisma save (DC 10 minor, 15 moderate, 20 major) or gain 1 level of madness.
+Levels: 1 Disadvantage on ability checks; 2 confused 1 minute per 24 h; 3 Disadvantage on attacks and saves; 4 HP maximum halved (with mana: HP and mana maximums −1/4); 5 confused 1 hour per 24 h; 6 irrecoverably insane.
+Coping mechanism (d12, works as a Flaw): while you stay true to it you ignore one level and can recover 1 level per Long Rest after 24 h true to it. Non-sentient beings are immune.
+(WoW 5e)
+
+@lanzamiento_cabala | WoW 5e | Cabal Casting
+Optional rule: casters of the same class (or derivatives) join together; entering costs your movement and members are treated as channeling. The leader chooses the spell and everyone pays its resources.
+Members 3 / 7 / 13 / 42 / 101 → spell heightened +1 / +2 / +3 / +4 / +5 levels (max level 9). The spell must be within 2 levels of what the least-skilled member can cast.
+The leader makes an Intelligence (Arcana) check, DC 10 (15 when mixing traditions). Afterwards each member makes a DC 10 Stamina save or gains 1 Exhaustion level. Metamagic options can be applied instead of heightening.
+(WoW 5e)
+
+@fabricacion | WoW 5e | Crafting
+Requires time, materials worth half the price, proficiency with the tool, and a check if the GM asks.
+Complexity: very simple 10 min DC 7; simple (simple weapon) 1 hour DC 10; moderate (martial weapon, light armor) 1 day DC 13; complex (medium armor) 1 week DC 16; highly complex (heavy armor, construct) 2 weeks DC 19. Beating the DC by 10 or more halves the time.
+Base price by rarity (consumables): common 20 gp, uncommon 80, rare 320, epic 1,280, legendary 5,120, artifact 20,480. Use-items ×10; infused items and creatures ×25.
+Discovering new formulas: 2 weeks and 50 gp per spell level (or 1 week / 75 gp per device rarity step).
+(WoW 5e)
+
+@infusion | WoW 5e | Infusion and Greater Attunement
+Infusion: creating magic items with infusion dust and a formula (matrix). Requires Infusion Kit proficiency (4+ caster levels and Intelligence 15, or the Infusionist feat). Complexity by rarity: common very simple, uncommon simple, rare moderate, epic complex, legendary and artifact highly complex.
+Greater attunement: only one item at a time; it appears uncommon until attuned and grows with the wielder's level: level 1 +1 weapon; level 5 (rare) +2 weapon or +1 armor; level 11 (epic) +3 weapon or +2 armor; level 17 (legendary) +3 armor.
+Special materials (arcanite, fel iron, mithril, saronite...) have their own AC, HP and resistances.
+(WoW 5e)
+
+@llamada | WoW 5e | Calling, Conjuring and Binding
+Call: a mental plea to a power (Burning Legion, Dragon Aspects, Holy Light, Lich King, spirits, Void, loa, Wild Gods...). Whoever answers, usually a servitor, receives a shard of your name and may lie about its allegiance. It can send an intangible projection (fly 30 ft, appears within 90 ft, only you hear it); dismissing it takes a DC 10 Charisma save (or 8 + the creature's proficiency + Charisma if it resists).
+Extraplanar binding: know the name, prepare conjure and bind, cast bind (the target must fail its save), and negotiate terms.
+(WoW 5e)
+
+@nombres_verdaderos | WoW 5e | True Names
+Learning a creature's true name takes 30 days of research per point of CR (half for social creatures, double for reclusive ones), at 1 gp per day plus living expenses.
+Using it (spoken aloud) allows, among others: temporary HP when conjuring it (2 × CR), imposing Disadvantage on its saves against your spells, sanctuary-like protection for 24 hours, reducing one damage Immunity to Resistance or removing a Resistance, or removing a condition immunity.
+(WoW 5e)
+
+@juramentos | WoW 5e | Oaths and Blood Oaths
+Pledges of loyalty sworn before a representative of the spirits or a divine power. Willingly breaking a sincere oath may curse the oath-giver (as Bestow Curse).
+If compelled to act against your oath, you gain Advantage on one d20 roll to resist, once per Short Rest.
+(WoW 5e)
+
+@reentrenar | WoW 5e | Retraining
+Changing a class or a chosen class feature (Fighting Style, a Tinker's Patent...) takes 7 days and 25 gp per level of the affected class.
+(WoW 5e)

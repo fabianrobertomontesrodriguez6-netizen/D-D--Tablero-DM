@@ -1,0 +1,57 @@
+cmake_minimum_required(VERSION 3.16)
+project(TableroDnD VERSION 0.1.0 LANGUAGES C CXX)
+set(VERSION_ETIQUETA "beta" CACHE STRING "Sufijo de versión (beta, rc1, vacío para estable)")
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+if(NOT CMAKE_BUILD_TYPE)
+  set(CMAKE_BUILD_TYPE Release)
+endif()
+
+# ---- raylib (incluido en external/, compilado estático) ----
+set(BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
+set(BUILD_GAMES OFF CACHE BOOL "" FORCE)
+set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
+set(GLFW_BUILD_WAYLAND OFF CACHE BOOL "" FORCE)
+set(GLFW_BUILD_X11 ON CACHE BOOL "" FORCE)
+if(EXISTS ${CMAKE_SOURCE_DIR}/external/raylib/CMakeLists.txt)
+  add_subdirectory(external/raylib EXCLUDE_FROM_ALL)
+else()
+  # sin copia local: se descarga raylib 5.5 (lo que hace la compilación en GitHub)
+  include(FetchContent)
+  FetchContent_Declare(raylib GIT_REPOSITORY https://github.com/raysan5/raylib.git GIT_TAG 5.5 GIT_SHALLOW TRUE)
+  FetchContent_GetProperties(raylib)
+  if(NOT raylib_POPULATED)
+    FetchContent_Populate(raylib)
+    add_subdirectory(${raylib_SOURCE_DIR} ${raylib_BINARY_DIR} EXCLUDE_FROM_ALL)
+  endif()
+endif()
+# retratos en JPG además de PNG
+target_compile_definitions(raylib PRIVATE SUPPORT_FILEFORMAT_JPG=1)
+
+file(GLOB FUENTES CONFIGURE_DEPENDS ${CMAKE_SOURCE_DIR}/src/*.cpp)
+add_executable(TableroDnD ${FUENTES})
+target_link_libraries(TableroDnD PRIVATE raylib)
+if(VERSION_ETIQUETA)
+  set(VERSION_TEXTO "${PROJECT_VERSION}-${VERSION_ETIQUETA}")
+else()
+  set(VERSION_TEXTO "${PROJECT_VERSION}")
+endif()
+target_compile_definitions(TableroDnD PRIVATE VERSION_JUEGO="${VERSION_TEXTO}")
+
+if(WIN32)
+  # ejecutable de ventana (sin consola) y sin dependencias de DLL de MinGW
+  set_target_properties(TableroDnD PROPERTIES WIN32_EXECUTABLE ON)
+  target_link_options(TableroDnD PRIVATE -static -static-libgcc -static-libstdc++ -mwindows)
+else()
+  target_link_options(TableroDnD PRIVATE -static-libgcc -static-libstdc++)
+endif()
+if(NOT MSVC)
+  target_compile_options(TableroDnD PRIVATE -Wall -Wno-missing-field-initializers)
+endif()
+
+# copiar los recursos junto al ejecutable (en cada compilación, aunque no cambie el código)
+add_custom_target(copiar_assets ALL
+  COMMAND ${CMAKE_COMMAND} -E copy_directory ${CMAKE_SOURCE_DIR}/assets $<TARGET_FILE_DIR:TableroDnD>/assets
+  COMMENT "Copiando assets")
+add_dependencies(copiar_assets TableroDnD)

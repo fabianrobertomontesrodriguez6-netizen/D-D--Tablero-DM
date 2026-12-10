@@ -1,0 +1,741 @@
+{
+  "fuente": "World of Warcraft 5e v3.5 (DMShade, fan-made)",
+  "razas": [
+    {
+      "nombre": "Draenei",
+      "nombre_original": "Draenei",
+      "subrazas": [
+        {
+          "nombre": "Draenei inquebrantable",
+          "nombre_original": "True Draenei (Unbroken)",
+          "mejoras": {
+            "Fuerza": 2
+          },
+          "faccion": "Alianza",
+          "rasgos": "Don de los naaru: lanza 'luz renovadora' (nv 1) una vez por descanso; competencia en kit de joyería."
+        },
+        {
+          "nombre": "Krokul (draenei roto)",
+          "nombre_original": "Krokul (Broken Draenei)",
+          "mejoras": {
+            "Destreza": 2
+          },
+          "faccion": "Independiente",
+          "rasgos": "Adaptado: puede actuar aunque esté sorprendido; ventaja contra efectos del clima. Acechador: Percepción y Sigilo (pericia si ya tenía)."
+        }
+      ],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 18,
+      "mejoras": {},
+      "pg_extra_por_nivel": 0,
+      "faccion": "Según subraza",
+      "rasgos": "Entrenamiento marcial: espada larga, gran martillo, guja y ballesta pesada. Resistencia vil: resistencia al daño vil. Presencia heroica: 10 min de arenga dan PG temporales (nivel + ½ mod. CAR o SAB) a hasta 6 aliados, 1/descanso largo (o al hacer un crítico). Idiomas: común y eredun.",
+      "mejoras_eleccion": {
+        "cantidad": 1,
+        "valor": 1,
+        "opciones": [
+          "Sabiduría",
+          "Inteligencia"
+        ]
+      }
+    },
+    {
+      "nombre": "Enano",
+      "nombre_original": "Dwarf",
+      "subrazas": [
+        {
+          "nombre": "Martillo Salvaje",
+          "nombre_original": "Wildhammer",
+          "mejoras": {
+            "Sabiduría": 1
+          },
+          "faccion": "Alianza o independiente",
+          "rasgos": "Valentía: ventaja en salvaciones contra miedo. Nacido en la montaña: aclimatado a altitud y frío. Domador nato: Trato con Animales (pericia con bestias de montaña)."
+        },
+        {
+          "nombre": "Barbabronce",
+          "nombre_original": "Bronzebeard",
+          "mejoras": {
+            "Fuerza": 1
+          },
+          "faccion": "Alianza",
+          "rasgos": "Competencia con armas de fuego, explosivos y armadura ligera. Resiliencia: ventaja contra venenos y resistencia al veneno. Conocimiento de la piedra: pericia en Historia o Minería sobre piedra."
+        },
+        {
+          "nombre": "Hierro Negro",
+          "nombre_original": "Dark Iron",
+          "mejoras": {
+            "Inteligencia": 1
+          },
+          "faccion": "Alianza o independiente",
+          "rasgos": "Competencia con armas de fuego, explosivos y armadura ligera. Favor del Señor del Fuego: resistencia al fuego. Corazón ardiente: truco 'producir llama' (INT)."
+        }
+      ],
+      "tamano": "Mediano",
+      "velocidad_m": 7.5,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Constitución": 2
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Según subraza",
+      "rasgos": "Velocidad no reducida por armadura pesada. Armadura natural: CA 12 + mod. DES sin armadura. Forma de piedra: reacción al recibir daño, reduce 1d12 + mod. CON (1/descanso). Herramienta de artesano a elegir (herrero, cervecero, albañil o minería). Entrenamiento: hacha de batalla, hacha de mano, martillo ligero y de guerra. Idiomas: común y enano."
+    },
+    {
+      "nombre": "Elfo",
+      "nombre_original": "Elf",
+      "subrazas": [
+        {
+          "nombre": "Alto elfo (quel'dorei)",
+          "nombre_original": "High Elf (Quel'dorei)",
+          "mejoras": {
+            "Inteligencia": 1
+          },
+          "faccion": "Alianza o independiente",
+          "rasgos": "Alta magia: truco prestidigitación; detectar magia (nv 3) y silencio/mute (nv 5), INT. Legado arcano: +4 maná y +1 CD/ataque de conjuros, o truco extra de mago, o talento Flechas imbuidas (cazador). Idioma extra."
+        },
+        {
+          "nombre": "Elfo de sangre (sin'dorei)",
+          "nombre_original": "Blood Elf (Sin'dorei)",
+          "mejoras": {
+            "Inteligencia": 1
+          },
+          "faccion": "Horda o independiente",
+          "rasgos": "Igual que el alto elfo. Magia de sangre: como Alta magia, puede elegir taumaturgia y quemar maná en lugar de prestidigitación y mute. Se recomienda la regla opcional de abstinencia de maná."
+        },
+        {
+          "nombre": "Elfo de la noche (kaldorei)",
+          "nombre_original": "Night Elf (Kaldorei)",
+          "mejoras": {
+            "Sabiduría": 1
+          },
+          "faccion": "Alianza o independiente",
+          "rasgos": "Resistencia natural: ventaja contra venenos, resistencia a rayo y veneno. Máscara de la naturaleza: esconderse con ligera ocultación natural. Fusión con las sombras: ventaja en Sigilo con luz tenue u oscuridad."
+        },
+        {
+          "nombre": "Nocheterna (shal'dorei)",
+          "nombre_original": "Nightborne (Shal'dorei)",
+          "mejoras": {
+            "Inteligencia": 1
+          },
+          "faccion": "Horda o independiente",
+          "rasgos": "Afinidad arcana (elige: +1 daño arcano por dado, golpe arcano 1d6 escalable, o ráfaga de energía). Bendición del Pozo de la Noche: resistencia arcana. Magia nocheterna: mano de mago; detectar magia (nv 3), explosión arcana (nv 5). Idioma extra."
+        },
+        {
+          "nombre": "Elfo del Vacío (ren'dorei)",
+          "nombre_original": "Void Elf (Ren'dorei)",
+          "mejoras": {},
+          "faccion": "Alianza o independiente",
+          "rasgos": "Escalofrío nocturno: resistencia a sombra. Calma preternatural: ventaja en pruebas de CON de concentración. Grieta espacial: teleporte (paso nebuloso) 1/descanso largo. Magia del Vacío: toque gélido; detectar magia (nv 3), palabra de las sombras: dolor (nv 5). El manual no indica mejora de característica."
+        }
+      ],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Destreza": 2
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Según subraza",
+      "rasgos": "Sentidos místicos: pericia en Arcanos al identificar objetos, saber o conjuros mágicos. Sentidos agudos: competencia en Percepción. Entrenamiento élfico: espada larga, arco largo, estoque y arco corto. Idiomas: común y élfico (cualquier dialecto)."
+    },
+    {
+      "nombre": "Renegado",
+      "nombre_original": "Forsaken",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 18,
+      "mejoras": {},
+      "pg_extra_por_nivel": 0,
+      "faccion": "Horda o independiente",
+      "rasgos": "Tamaño según la raza original (normalmente Mediano). Canibalizar: devorar un cadáver (1 min) permite gastar dados de golpe como en descanso corto. Conocimiento del más allá (elige uno): sangre élfica, sangre humana (+1 a una característica y rasgo Habilidoso), toque necrótico (runa de plaga), alquimista nato o sangre orca (+1 FUE y un talento). Naturaleza no muerta: no respira, come ni duerme; inmune a venenos y enfermedades no mágicos; cuenta como no muerto para curación. Voluntad de los Renegados: ventaja contra miedo. Idiomas: común, jerga de las cloacas y uno extra."
+    },
+    {
+      "nombre": "Gnomo",
+      "nombre_original": "Gnome",
+      "subrazas": [],
+      "tamano": "Pequeño",
+      "velocidad_m": 7.5,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Inteligencia": 2,
+        "Constitución": 1
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Alianza",
+      "rasgos": "Saber de artífice: pericia en Historia sobre objetos mágicos, alquímicos o tecnológicos. Escapista: ventaja para liberarse de presas y ataduras. Astucia gnómica: ventaja en salvaciones de INT, SAB y CAR contra magia. Manitas nato: herramientas de ingeniero (bonificador +1). Sigilo natural: esconderse tras criaturas más grandes. Idiomas: común, gnomo y uno extra."
+    },
+    {
+      "nombre": "Goblin",
+      "nombre_original": "Goblin",
+      "subrazas": [],
+      "tamano": "Pequeño",
+      "velocidad_m": 7.5,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Inteligencia": 2,
+        "Carisma": 1
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Independiente u Horda",
+      "rasgos": "Las mejores ofertas: compra un 10% más barato y vende un 10% más caro; competencia en Persuasión. Habituado a explosiones: resistencia al trueno. Vivir mejor (elige): dos habilidades, herramientas de ingeniero (+1) o alquimia como alquimista de nivel 1. Saber de comerciante: doble competencia en Historia sobre objetos mágicos/tecnológicos. Idiomas: común, goblin y tres extra."
+    },
+    {
+      "nombre": "Humano",
+      "nombre_original": "Human",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 0,
+      "mejoras": {},
+      "pg_extra_por_nivel": 0,
+      "faccion": "Mayoritariamente Alianza (variable)",
+      "rasgos": "Dote: una dote a elección. Espíritu humano: ventaja en una salvación, 1/descanso corto. Habilidoso: competencia en una habilidad o herramienta (no ingeniero ni kit de infusión). Idiomas: común y uno extra.",
+      "mejoras_eleccion": {
+        "cantidad": 2,
+        "valor": 1,
+        "opciones": [
+          "Fuerza",
+          "Destreza",
+          "Constitución",
+          "Inteligencia",
+          "Sabiduría",
+          "Carisma"
+        ],
+        "distintas": true
+      }
+    },
+    {
+      "nombre": "Orco",
+      "nombre_original": "Orc",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Fuerza": 2,
+        "Constitución": 1
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Horda",
+      "rasgos": "Amenazador: competencia en Intimidación o Perspicacia; puede usar FUE para Intimidación. Tradición guerrera (elige dos): talento Agresivo, Crítico brutal, Implacable, Resistente al choque, o dos habilidades entre Trato con Animales, Medicina, Naturaleza, Percepción y Supervivencia. Entrenamiento: hacha de batalla, hacha de mano, garras de ataque y arco corto. Idiomas: común y orco.",
+      "mejoras_eleccion": {
+        "cantidad": 1,
+        "valor": 1,
+        "opciones": [
+          "Inteligencia",
+          "Sabiduría",
+          "Carisma",
+          "Destreza"
+        ]
+      }
+    },
+    {
+      "nombre": "Pandaren",
+      "nombre_original": "Pandaren",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 0,
+      "mejoras": {
+        "Constitución": 2,
+        "Sabiduría": 1
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Independiente, Horda o Alianza",
+      "rasgos": "Rebote: reacción para reducir daño por caída en 5 × mod. CON. Paz interior: Perspicacia y Percepción; +1 CA con armadura ligera o sin armadura. Dote a elegir: Pendenciero, Apresador o Maestro cervecero (si empieza como monje). Idiomas: común y pandaren."
+    },
+    {
+      "nombre": "Tauren",
+      "nombre_original": "Tauren",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 0,
+      "mejoras": {
+        "Fuerza": 2,
+        "Sabiduría": 1,
+        "Constitución": 1
+      },
+      "pg_extra_por_nivel": 1,
+      "faccion": "Horda",
+      "rasgos": "Aguante: +1 PG máx. por nivel y resistencia al veneno. Cornada: ataque desarmado 1d8 perforante + FUE; tras Correr puede Empujar. Complexión poderosa: cuenta como una categoría mayor para carga. Caminante de las llanuras: +3 m de velocidad tras 3 asaltos corriendo. Autodominio: Naturaleza o Percepción, y minería o herboristería. Pisotón de guerra: talento Temblor. Idiomas: común y taur-ahe."
+    },
+    {
+      "nombre": "Trol",
+      "nombre_original": "Troll",
+      "subrazas": [
+        {
+          "nombre": "Amani (trol del bosque)",
+          "nombre_original": "Amani (Forest Troll)",
+          "mejoras": {},
+          "faccion": "Desconocida",
+          "rasgos": "Sin contenido en el manual (marcado 'TODO: Coming Soon')."
+        },
+        {
+          "nombre": "Lanza Negra (trol de la jungla)",
+          "nombre_original": "Darkspear (Jungle Troll)",
+          "mejoras": {
+            "Destreza": 1
+          },
+          "faccion": "Horda o independiente",
+          "rasgos": "Promesa oscura (elige): alquimia como alquimista de nivel 1, o competencia en Intimidación y Sigilo."
+        },
+        {
+          "nombre": "Drakkari (trol de hielo)",
+          "nombre_original": "Drakkari (Ice Troll)",
+          "mejoras": {
+            "Constitución": 1,
+            "Fuerza": 1
+          },
+          "faccion": "Independiente",
+          "rasgos": "Tierra hostil: resistencia al frío."
+        },
+        {
+          "nombre": "Farraki (trol de arena)",
+          "nombre_original": "Farraki (Sand Troll)",
+          "mejoras": {
+            "Destreza": 1,
+            "Constitución": 1
+          },
+          "faccion": "Independiente",
+          "rasgos": "Tierra hostil: resistencia al fuego."
+        }
+      ],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Destreza": 1,
+        "Constitución": 1
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Según subraza",
+      "rasgos": "Cultura ancestral (elige): truco burla cruel (bendecido por los loa) o terreno predilecto como cazador nv 1. Regeneración rápida: tira dos veces los dados de curación y elige el mayor; regenera miembros perdidos. Olfato agudo: ventaja en Percepción por olfato. Entrenamiento: hacha de batalla, hacha de mano y armas arrojadizas o de munición (salvo armas de fuego). Idiomas: común y trol.",
+      "mejoras_eleccion": {
+        "cantidad": 1,
+        "valor": 1,
+        "opciones": [
+          "Fuerza",
+          "Inteligencia",
+          "Sabiduría",
+          "Carisma"
+        ]
+      }
+    },
+    {
+      "nombre": "Huargen",
+      "nombre_original": "Worgen",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Destreza": 2,
+        "Fuerza": 1
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Independiente o Alianza",
+      "rasgos": "Aberración: ventaja contra venenos y resistencia al veneno. Forma de huargen (acción): mordisco 1d6 / garras 1d4 que escalan como el monje, Correr como acción adicional, presa con garras, armas mágicas integradas. Maldición (elige): Abrazar a la bestia (transformación como acción adicional, PG temporales, ataque extra desarmado) o Rechazar a la bestia (PG temporales tras descanso, Perspicacia y Percepción, ventaja para rastrear). Idiomas: común y uno extra."
+    },
+    {
+      "nombre": "Draenei inquebrantable",
+      "nombre_original": "True Draenei (Unbroken)",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Fuerza": 2
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Alianza",
+      "rasgos": "Entrenamiento marcial: espada larga, gran martillo, guja y ballesta pesada. Resistencia vil: resistencia al daño vil. Presencia heroica: 10 min de arenga dan PG temporales (nivel + ½ mod. CAR o SAB) a hasta 6 aliados, 1/descanso largo (o al hacer un crítico). Idiomas: común y eredun. | Draenei inquebrantable: Don de los naaru: lanza 'luz renovadora' (nv 1) una vez por descanso; competencia en kit de joyería.",
+      "mejoras_eleccion": {
+        "cantidad": 1,
+        "valor": 1,
+        "opciones": [
+          "Sabiduría",
+          "Inteligencia"
+        ]
+      },
+      "variante_de": "Draenei"
+    },
+    {
+      "nombre": "Krokul",
+      "nombre_original": "Krokul (Broken Draenei)",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Destreza": 2
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Independiente",
+      "rasgos": "Entrenamiento marcial: espada larga, gran martillo, guja y ballesta pesada. Resistencia vil: resistencia al daño vil. Presencia heroica: 10 min de arenga dan PG temporales (nivel + ½ mod. CAR o SAB) a hasta 6 aliados, 1/descanso largo (o al hacer un crítico). Idiomas: común y eredun. | Krokul (draenei roto): Adaptado: puede actuar aunque esté sorprendido; ventaja contra efectos del clima. Acechador: Percepción y Sigilo (pericia si ya tenía).",
+      "mejoras_eleccion": {
+        "cantidad": 1,
+        "valor": 1,
+        "opciones": [
+          "Sabiduría",
+          "Inteligencia"
+        ]
+      },
+      "variante_de": "Draenei"
+    },
+    {
+      "nombre": "Enano Martillo Salvaje",
+      "nombre_original": "Wildhammer",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 7.5,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Constitución": 2,
+        "Sabiduría": 1
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Alianza o independiente",
+      "rasgos": "Velocidad no reducida por armadura pesada. Armadura natural: CA 12 + mod. DES sin armadura. Forma de piedra: reacción al recibir daño, reduce 1d12 + mod. CON (1/descanso). Herramienta de artesano a elegir (herrero, cervecero, albañil o minería). Entrenamiento: hacha de batalla, hacha de mano, martillo ligero y de guerra. Idiomas: común y enano. | Martillo Salvaje: Valentía: ventaja en salvaciones contra miedo. Nacido en la montaña: aclimatado a altitud y frío. Domador nato: Trato con Animales (pericia con bestias de montaña).",
+      "variante_de": "Enano"
+    },
+    {
+      "nombre": "Enano Barbabronce",
+      "nombre_original": "Bronzebeard",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 7.5,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Constitución": 2,
+        "Fuerza": 1
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Alianza",
+      "rasgos": "Velocidad no reducida por armadura pesada. Armadura natural: CA 12 + mod. DES sin armadura. Forma de piedra: reacción al recibir daño, reduce 1d12 + mod. CON (1/descanso). Herramienta de artesano a elegir (herrero, cervecero, albañil o minería). Entrenamiento: hacha de batalla, hacha de mano, martillo ligero y de guerra. Idiomas: común y enano. | Barbabronce: Competencia con armas de fuego, explosivos y armadura ligera. Resiliencia: ventaja contra venenos y resistencia al veneno. Conocimiento de la piedra: pericia en Historia o Minería sobre piedra.",
+      "variante_de": "Enano"
+    },
+    {
+      "nombre": "Enano Hierro Negro",
+      "nombre_original": "Dark Iron",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 7.5,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Constitución": 2,
+        "Inteligencia": 1
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Alianza o independiente",
+      "rasgos": "Velocidad no reducida por armadura pesada. Armadura natural: CA 12 + mod. DES sin armadura. Forma de piedra: reacción al recibir daño, reduce 1d12 + mod. CON (1/descanso). Herramienta de artesano a elegir (herrero, cervecero, albañil o minería). Entrenamiento: hacha de batalla, hacha de mano, martillo ligero y de guerra. Idiomas: común y enano. | Hierro Negro: Competencia con armas de fuego, explosivos y armadura ligera. Favor del Señor del Fuego: resistencia al fuego. Corazón ardiente: truco 'producir llama' (INT).",
+      "variante_de": "Enano"
+    },
+    {
+      "nombre": "Alto elfo",
+      "nombre_original": "High Elf (Quel'dorei)",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Destreza": 2,
+        "Inteligencia": 1
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Alianza o independiente",
+      "rasgos": "Sentidos místicos: pericia en Arcanos al identificar objetos, saber o conjuros mágicos. Sentidos agudos: competencia en Percepción. Entrenamiento élfico: espada larga, arco largo, estoque y arco corto. Idiomas: común y élfico (cualquier dialecto). | Alto elfo (quel'dorei): Alta magia: truco prestidigitación; detectar magia (nv 3) y silencio/mute (nv 5), INT. Legado arcano: +4 maná y +1 CD/ataque de conjuros, o truco extra de mago, o talento Flechas imbuidas (cazador). Idioma extra.",
+      "variante_de": "Elfo"
+    },
+    {
+      "nombre": "Elfo de sangre",
+      "nombre_original": "Blood Elf (Sin'dorei)",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Destreza": 2,
+        "Inteligencia": 1
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Horda o independiente",
+      "rasgos": "Sentidos místicos: pericia en Arcanos al identificar objetos, saber o conjuros mágicos. Sentidos agudos: competencia en Percepción. Entrenamiento élfico: espada larga, arco largo, estoque y arco corto. Idiomas: común y élfico (cualquier dialecto). | Elfo de sangre (sin'dorei): Igual que el alto elfo. Magia de sangre: como Alta magia, puede elegir taumaturgia y quemar maná en lugar de prestidigitación y mute. Se recomienda la regla opcional de abstinencia de maná.",
+      "variante_de": "Elfo"
+    },
+    {
+      "nombre": "Elfo de la noche",
+      "nombre_original": "Night Elf (Kaldorei)",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Destreza": 2,
+        "Sabiduría": 1
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Alianza o independiente",
+      "rasgos": "Sentidos místicos: pericia en Arcanos al identificar objetos, saber o conjuros mágicos. Sentidos agudos: competencia en Percepción. Entrenamiento élfico: espada larga, arco largo, estoque y arco corto. Idiomas: común y élfico (cualquier dialecto). | Elfo de la noche (kaldorei): Resistencia natural: ventaja contra venenos, resistencia a rayo y veneno. Máscara de la naturaleza: esconderse con ligera ocultación natural. Fusión con las sombras: ventaja en Sigilo con luz tenue u oscuridad.",
+      "variante_de": "Elfo"
+    },
+    {
+      "nombre": "Nocheterna",
+      "nombre_original": "Nightborne (Shal'dorei)",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Destreza": 2,
+        "Inteligencia": 1
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Horda o independiente",
+      "rasgos": "Sentidos místicos: pericia en Arcanos al identificar objetos, saber o conjuros mágicos. Sentidos agudos: competencia en Percepción. Entrenamiento élfico: espada larga, arco largo, estoque y arco corto. Idiomas: común y élfico (cualquier dialecto). | Nocheterna (shal'dorei): Afinidad arcana (elige: +1 daño arcano por dado, golpe arcano 1d6 escalable, o ráfaga de energía). Bendición del Pozo de la Noche: resistencia arcana. Magia nocheterna: mano de mago; detectar magia (nv 3), explosión arcana (nv 5). Idioma extra.",
+      "variante_de": "Elfo"
+    },
+    {
+      "nombre": "Elfo del Vacío",
+      "nombre_original": "Void Elf (Ren'dorei)",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Destreza": 2
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Alianza o independiente",
+      "rasgos": "Sentidos místicos: pericia en Arcanos al identificar objetos, saber o conjuros mágicos. Sentidos agudos: competencia en Percepción. Entrenamiento élfico: espada larga, arco largo, estoque y arco corto. Idiomas: común y élfico (cualquier dialecto). | Elfo del Vacío (ren'dorei): Escalofrío nocturno: resistencia a sombra. Calma preternatural: ventaja en pruebas de CON de concentración. Grieta espacial: teleporte (paso nebuloso) 1/descanso largo. Magia del Vacío: toque gélido; detectar magia (nv 3), palabra de las sombras: dolor (nv 5). El manual no indica mejora de característica.",
+      "variante_de": "Elfo"
+    },
+    {
+      "nombre": "Trol Lanza Negra",
+      "nombre_original": "Darkspear (Jungle Troll)",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Destreza": 2,
+        "Constitución": 1
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Horda o independiente",
+      "rasgos": "Cultura ancestral (elige): truco burla cruel (bendecido por los loa) o terreno predilecto como cazador nv 1. Regeneración rápida: tira dos veces los dados de curación y elige el mayor; regenera miembros perdidos. Olfato agudo: ventaja en Percepción por olfato. Entrenamiento: hacha de batalla, hacha de mano y armas arrojadizas o de munición (salvo armas de fuego). Idiomas: común y trol. | Lanza Negra (trol de la jungla): Promesa oscura (elige): alquimia como alquimista de nivel 1, o competencia en Intimidación y Sigilo.",
+      "mejoras_eleccion": {
+        "cantidad": 1,
+        "valor": 1,
+        "opciones": [
+          "Fuerza",
+          "Inteligencia",
+          "Sabiduría",
+          "Carisma"
+        ]
+      },
+      "variante_de": "Trol"
+    },
+    {
+      "nombre": "Trol de hielo (Drakkari)",
+      "nombre_original": "Drakkari (Ice Troll)",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Destreza": 1,
+        "Constitución": 2,
+        "Fuerza": 1
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Independiente",
+      "rasgos": "Cultura ancestral (elige): truco burla cruel (bendecido por los loa) o terreno predilecto como cazador nv 1. Regeneración rápida: tira dos veces los dados de curación y elige el mayor; regenera miembros perdidos. Olfato agudo: ventaja en Percepción por olfato. Entrenamiento: hacha de batalla, hacha de mano y armas arrojadizas o de munición (salvo armas de fuego). Idiomas: común y trol. | Drakkari (trol de hielo): Tierra hostil: resistencia al frío.",
+      "mejoras_eleccion": {
+        "cantidad": 1,
+        "valor": 1,
+        "opciones": [
+          "Fuerza",
+          "Inteligencia",
+          "Sabiduría",
+          "Carisma"
+        ]
+      },
+      "variante_de": "Trol"
+    },
+    {
+      "nombre": "Trol de arena (Farraki)",
+      "nombre_original": "Farraki (Sand Troll)",
+      "subrazas": [],
+      "tamano": "Mediano",
+      "velocidad_m": 9,
+      "vision_oscuridad_m": 18,
+      "mejoras": {
+        "Destreza": 2,
+        "Constitución": 2
+      },
+      "pg_extra_por_nivel": 0,
+      "faccion": "Independiente",
+      "rasgos": "Cultura ancestral (elige): truco burla cruel (bendecido por los loa) o terreno predilecto como cazador nv 1. Regeneración rápida: tira dos veces los dados de curación y elige el mayor; regenera miembros perdidos. Olfato agudo: ventaja en Percepción por olfato. Entrenamiento: hacha de batalla, hacha de mano y armas arrojadizas o de munición (salvo armas de fuego). Idiomas: común y trol. | Farraki (trol de arena): Tierra hostil: resistencia al fuego.",
+      "mejoras_eleccion": {
+        "cantidad": 1,
+        "valor": 1,
+        "opciones": [
+          "Fuerza",
+          "Inteligencia",
+          "Sabiduría",
+          "Carisma"
+        ]
+      },
+      "variante_de": "Trol"
+    }
+  ],
+  "clases": [
+    {
+      "nombre": "Alquimista",
+      "nombre_original": "Alchemist",
+      "dado_golpe": 8,
+      "caracteristica_principal": "Inteligencia",
+      "salvaciones": [
+        "Inteligencia",
+        "Constitución"
+      ],
+      "lanzador": true
+    },
+    {
+      "nombre": "Caballero de la muerte",
+      "nombre_original": "Death Knight",
+      "dado_golpe": 10,
+      "caracteristica_principal": "Fuerza",
+      "salvaciones": [
+        "Fuerza",
+        "Sabiduría"
+      ],
+      "lanzador": true
+    },
+    {
+      "nombre": "Druida",
+      "nombre_original": "Druid",
+      "dado_golpe": 8,
+      "caracteristica_principal": "Sabiduría",
+      "salvaciones": [
+        "Carisma",
+        "Constitución"
+      ],
+      "lanzador": true
+    },
+    {
+      "nombre": "Cazador",
+      "nombre_original": "Hunter",
+      "dado_golpe": 10,
+      "caracteristica_principal": "Destreza",
+      "salvaciones": [
+        "Fuerza",
+        "Destreza"
+      ],
+      "lanzador": true
+    },
+    {
+      "nombre": "Mago",
+      "nombre_original": "Mage",
+      "dado_golpe": 6,
+      "caracteristica_principal": "Inteligencia",
+      "salvaciones": [
+        "Inteligencia",
+        "Sabiduría"
+      ],
+      "lanzador": true
+    },
+    {
+      "nombre": "Monje",
+      "nombre_original": "Monk",
+      "dado_golpe": 8,
+      "caracteristica_principal": "Destreza",
+      "salvaciones": [
+        "Fuerza",
+        "Destreza"
+      ],
+      "lanzador": false
+    },
+    {
+      "nombre": "Paladín",
+      "nombre_original": "Paladin",
+      "dado_golpe": 10,
+      "caracteristica_principal": "Fuerza",
+      "salvaciones": [
+        "Constitución",
+        "Carisma"
+      ],
+      "lanzador": true
+    },
+    {
+      "nombre": "Sacerdote",
+      "nombre_original": "Priest",
+      "dado_golpe": 8,
+      "caracteristica_principal": "Sabiduría",
+      "salvaciones": [
+        "Sabiduría",
+        "Carisma"
+      ],
+      "lanzador": true
+    },
+    {
+      "nombre": "Pícaro",
+      "nombre_original": "Rogue",
+      "dado_golpe": 8,
+      "caracteristica_principal": "Destreza",
+      "salvaciones": [
+        "Destreza",
+        "Inteligencia"
+      ],
+      "lanzador": false
+    },
+    {
+      "nombre": "Chamán",
+      "nombre_original": "Shaman",
+      "dado_golpe": 8,
+      "caracteristica_principal": "Sabiduría",
+      "salvaciones": [
+        "Constitución",
+        "Carisma"
+      ],
+      "lanzador": true
+    },
+    {
+      "nombre": "Manitas",
+      "nombre_original": "Tinker",
+      "dado_golpe": 8,
+      "caracteristica_principal": "Inteligencia",
+      "salvaciones": [
+        "Destreza",
+        "Inteligencia"
+      ],
+      "lanzador": false
+    },
+    {
+      "nombre": "Brujo",
+      "nombre_original": "Warlock",
+      "dado_golpe": 6,
+      "caracteristica_principal": "Carisma",
+      "salvaciones": [
+        "Carisma",
+        "Sabiduría"
+      ],
+      "lanzador": true
+    },
+    {
+      "nombre": "Guerrero",
+      "nombre_original": "Warrior",
+      "dado_golpe": 10,
+      "caracteristica_principal": "Fuerza",
+      "salvaciones": [
+        "Fuerza",
+        "Constitución"
+      ],
+      "lanzador": false
+    }
+  ]
+}

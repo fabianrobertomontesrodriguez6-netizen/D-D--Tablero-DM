@@ -1,0 +1,1423 @@
+# Traducción de la interfaz al inglés.
+# Formato: bloques de dos líneas (español / inglés) separados por una línea vacía.
+# La línea en español debe coincidir EXACTAMENTE con el texto del código (acentos, espacios y puntuación).
+# "\n" = salto de línea. Las líneas que empiezan por # son comentarios.
+
+# ------------------------------------------------------------ pantalla de inicio
+Mesa 3D del Game Master
+3D Game Master table
+
+JUGAR
+PLAY
+
+Reglas: SRD 5.2.1 (CC-BY-4.0)
+Rules: SRD 5.2.1 (CC-BY-4.0)
+
+Menú principal
+Main menu
+
+▶ Continuar campaña
+▶ Continue campaign
+
+Elegir campaña
+Choose campaign
+
+Crear campaña
+Create campaign
+
+Visor de personajes
+Character viewer
+
+← Volver a la intro
+← Back to intro
+
+Salir
+Quit
+
+Aún no hay ninguna campaña.
+There are no campaigns yet.
+
+Crear la primera
+Create the first one
+
+ÚLTIMA CAMPAÑA
+LAST CAMPAIGN
+
+CAMPAÑA
+CAMPAIGN
+
+Esta campaña todavía no tiene escenarios
+This campaign has no scenarios yet
+
+Personajes
+Characters
+
+ escenarios · nivel inicial 
+ scenarios · starting level 
+
+Abrir campaña
+Open campaign
+
+CREAR CAMPAÑA
+CREATE CAMPAIGN
+
+Aventura lista para jugar
+Ready-to-play adventure
+
+Campaña en blanco
+Blank campaign
+
+De qué trata
+What it's about
+
+Crear y empezar a jugar
+Create and start playing
+
+No se pudo crear la carpeta de la campaña
+Could not create the campaign folder
+
+Aventura creada: 
+Adventure created: 
+
+Nombre
+Name
+
+Mundo / ambientación
+World / setting
+
+D&D clásico (SRD 5.2.1)
+Classic D&D (SRD 5.2.1)
+
+Mundo de facciones
+Faction world
+
+Vacía
+Empty
+
+Azeroth según el manual WoW 5e: 21 razas y subrazas (orcos, tauren, elfos de sangre, huargen...) y sus 13 clases (chamán, caballero de la muerte, cazador...).
+Azeroth as in the WoW 5e handbook: 21 races and subraces (orcs, tauren, blood elves, worgen...) and its 13 classes (shaman, death knight, hunter...).
+
+Las 9 especies y las 12 clases del documento de referencia oficial.
+The 9 species and 12 classes from the official System Reference Document.
+
+Dos grandes facciones en guerra. Razas: humanos, enanos, gnomos, elfos, orcos, trols, hombres-toro, no-muertos y goblins, con reglas basadas en el SRD. Puedes renombrarlas y ajustar sus rasgos.
+Two great factions at war. Races: humans, dwarves, gnomes, elves, orcs, trolls, bull-men, undead and goblins, with SRD-based rules. You can rename them and tweak their traits.
+
+Sin razas predefinidas: las creas tú en el editor de campaña.
+No predefined races: you create them in the campaign editor.
+
+Los personajes que traigas de otras campañas empezarán en el nivel inicial de esta, y solo podrán unirse si su raza existe en este mundo.
+Characters brought from other campaigns start at this campaign's starting level, and can only join if their race exists in this world.
+
+Campaña creada: 
+Campaign created: 
+
+ personajes
+ characters
+
+ELEGIR CAMPAÑA
+CHOOSE CAMPAIGN
+
+No hay campañas.
+No campaigns.
+
+Glosario de reglas
+Rules glossary
+
+# ------------------------------------------------------------ glosario
+Glosario (F2)
+Glossary (F2)
+
+Buscar
+Search
+
+Todas
+All
+
+Sin resultados
+No results
+
+No se encontró el glosario
+Glossary not found
+
+# ------------------------------------------------------------ editor de campaña
+Nombre de la campaña
+Campaign name
+
+Ambientación
+Setting
+
+Descripción (Mayús+Intro para nueva línea)
+Description (Shift+Enter for a new line)
+
+Nivel inicial de los personajes
+Characters' starting level
+
+Los personajes creados o importados en esta campaña empiezan en este nivel.
+Characters created or imported in this campaign start at this level.
+
+Clases permitidas
+Allowed classes
+
+Carpeta: 
+Folder: 
+
++ Raza nueva
++ New race
+
+Raza nueva
+New race
+
++ del SRD
++ from SRD
+
+Ya existe esa raza
+That race already exists
+
+Tamaño
+Size
+
+Modelo 3D de la ficha
+Token 3D model
+
+Velocidad (m)
+Speed (m)
+
+Visión oscuridad (m)
+Darkvision (m)
+
+PG extra / nivel
+Extra HP / level
+
+Rasgos (texto de reglas)
+Traits (rules text)
+
+ personaje(s) usan esta raza.
+ character(s) use this race.
+
+Eliminar raza
+Delete race
+
+Las razas definen qué personajes pueden existir en este mundo. Un personaje que viene de otra campaña solo se puede importar si aquí existe una raza con el mismo nombre.\n\nSi cambias el nombre de una raza, los personajes que ya la usan conservan el nombre antiguo.
+Races define which characters can exist in this world. A character from another campaign can only be imported if a race with the same name exists here.\n\nIf you rename a race, characters already using it keep the old name.
+
+ · nivel 
+ · level 
+
+Personajes de la campaña
+Campaign characters
+
++ Nuevo personaje
++ New character
+
+Editar
+Edit
+
+¿Seguro?
+Sure?
+
+Borrar
+Delete
+
+Sin personajes todavía.
+No characters yet.
+
+Traer personajes de otra campaña
+Bring characters from another campaign
+
+No hay otras campañas. Cuando las haya, podrás traer aquí sus personajes: empezarán en el nivel %1 y solo si su raza existe en este mundo.
+There are no other campaigns. When there are, you can bring their characters here: they will start at level %1, and only if their race exists in this world.
+
+Traer (pasa a nivel 
+Bring (becomes level 
+
+ se une a la campaña en el nivel 
+ joins the campaign at level 
+
+nivel 
+level 
+
+Esa campaña no tiene personajes.
+That campaign has no characters.
+
+Ya forma parte de esta campaña.
+Already part of this campaign.
+
+La raza "%1" no existe en el mundo de "%2".
+The race "%1" does not exist in the world of "%2".
+
+La clase "%1" no está permitida en "%2".
+The class "%1" is not allowed in "%2".
+
+Claro del bosque
+Forest clearing
+
+Escenarios
+Scenarios
+
+Abrir
+Open
+
+Nuevo escenario
+New scenario
+
+Ejemplo (bosque y campamento)
+Example (forest and camp)
+
+Vacío 24×18
+Empty 24×18
+
+Vacío 40×30
+Empty 40×30
+
+Crear y abrir
+Create and open
+
+Guardar
+Save
+
+Campaña guardada
+Campaign saved
+
+← Campañas
+← Campaigns
+
+General
+General
+
+Razas
+Races
+
+# ------------------------------------------------------------ ficha de personaje
+← Volver
+← Back
+
+(sin nombre)
+(unnamed)
+
+⚠ La raza "%1" no existe en esta campaña
+⚠ The race "%1" does not exist in this campaign
+
+Arrastra aquí una imagen PNG o JPG
+Drop a PNG or JPG image here
+
+Jugador
+Player
+
+Quitar retrato
+Remove portrait
+
+Cargar
+Load
+
+Retrato actualizado
+Portrait updated
+
+ruta de una imagen .png/.jpg...
+path to a .png/.jpg image...
+
+Raza
+Race
+
+Clase
+Class
+
+Trasfondo
+Background
+
+Modelo 3D
+3D model
+
+Nivel 
+Level 
+
+(sig. 
+(next 
+
+Subir nivel
+Level up
+
+ PX
+ XP
+
++ PX
++ XP
+
+ sube a nivel 
+ reaches level 
+
+Notas
+Notes
+
+Características
+Abilities
+
+Conjunto estándar
+Standard array
+
+Base
+Base
+
+Mejora
+Bonus
+
+Total
+Total
+
+Salv.
+Save
+
+Mejoras por repartir: 
+Improvements to assign: 
+
+ (máx. 20)
+ (max 20)
+
+Quitar mejoras
+Remove improvements
+
+Compra de puntos: fuera de rango (incluye trasfondo)
+Point buy: out of range (includes background)
+
+Compra de puntos: 
+Point buy: 
+
+Habilidades (%1 competencia)
+Skills (%1 proficiency)
+
+CA
+AC
+
+Iniciativa
+Initiative
+
+Velocidad
+Speed
+
+Competencia
+Proficiency
+
+Percep. pasiva
+Passive Perc.
+
+Puntos de golpe
+Hit points
+
+máx. %1  (d%2 por nivel)
+max %1  (d%2 per level)
+
+Temporales
+Temporary
+
+Descanso largo
+Long rest
+
+Descanso largo: PG al máximo y −1 de cansancio
+Long rest: HP to maximum and −1 exhaustion
+
+Armadura
+Armor
+
+CA manual (0 = calcular)
+Manual AC (0 = auto)
+
+ + Des)
+ + Dex)
+
+ + Des máx. 2)
+ + Dex max 2)
+
+Escudo (+2 CA)
+Shield (+2 AC)
+
+Cansancio
+Exhaustion
+
+−%1 a pruebas d20, −%2 m velocidad
+−%1 to d20 tests, −%2 m speed
+
+Rasgos de 
+Traits: 
+
+ · visión en la oscuridad
+ · darkvision
+
+Clase: 
+Class: 
+
+Dado de golpe d%1 · característica principal %2 · salvaciones de %3 y %4
+Hit die d%1 · primary ability %2 · %3 and %4 saving throws
+
+ · lanzador de conjuros
+ · spellcaster
+
+Procede de la campaña: 
+Comes from campaign: 
+
+# ------------------------------------------------------------ tablero
+ muere (daño masivo)
+ dies (massive damage)
+
+ recibe daño inconsciente: fallo de salvación de muerte
+ takes damage while unconscious: death save failure
+
+ muere en el acto (daño restante ≥ PG máximos)
+ dies instantly (remaining damage ≥ max HP)
+
+ cae a 0 PG: inconsciente
+ drops to 0 HP: unconscious
+
+ ha sido derrotado
+ has been defeated
+
+— Tiradas de iniciativa —
+— Initiative rolls —
+
+: iniciativa 
+: initiative 
+
+: iniciativa
+: initiative
+
+Ronda 
+Round 
+
+Expresión no válida: 
+Invalid expression: 
+
+  ¡20 natural!
+  Natural 20!
+
+  1 natural
+  Natural 1
+
+ (ventaja)
+ (advantage)
+
+ (desventaja)
+ (disadvantage)
+
+HERRAMIENTAS
+TOOLS
+
+Mover
+Move
+
+Medir
+Measure
+
+TERRENO
+TERRAIN
+
+▲ Elevar
+▲ Raise
+
+▼ Hundir
+▼ Lower
+
+Pincel
+Brush
+
+PERSONAJES DE LA CAMPAÑA
+CAMPAIGN CHARACTERS
+
+Crea personajes en la campaña.
+Create characters in the campaign.
+
+DECORADO
+SCENERY
+
+CRIATURAS (SRD)
+CREATURES (SRD)
+
+BANDOS
+SIDES
+
+TAMAÑO DEL TABLERO
+BOARD SIZE
+
+Aplicar 
+Apply 
+
+ casillas
+ squares
+
+FICHA SELECCIONADA
+SELECTED TOKEN
+
+Ficha
+Sheet
+
+PG 
+HP 
+
+ temp.)
+ temp.)
+
+Dañar
+Damage
+
+Curar
+Heal
+
++ PG temporales
++ Temp HP
+
+CA 
+AC 
+
+   Ini 
+   Init 
+
+Salvaciones de muerte
+Death saving throws
+
+Éxitos 
+Successes 
+
+Fallos 
+Failures 
+
+✗ Ha muerto
+✗ Dead
+
+Estable (inconsciente)
+Stable (unconscious)
+
+Tirar salvación de muerte
+Roll death saving throw
+
+: salvación de muerte 20 → recupera 1 PG
+: death save 20 → regains 1 HP
+
+: salvación de muerte 1 → dos fallos
+: death save 1 → two failures
+
+: salvación de muerte 
+: death save 
+
+ → éxito
+ → success
+
+ → fallo
+ → failure
+
+Pruebas / salvaciones
+Checks / saves
+
+: prueba de 
+: check of 
+
+: salvación de 
+: saving throw of 
+
+PG máx.
+Max HP
+
+Inic.
+Init.
+
+Vel.
+Spd.
+
+Tirar iniciativa (d20
+Roll initiative (d20
+
+Estados
+Conditions
+
+Rotar (R)
+Rotate (R)
+
+Duplicar
+Duplicate
+
+Quitar
+Remove
+
+Oculta a los jugadores
+Hidden from players
+
+COMBATE
+COMBAT
+
+⚔ Iniciar combate (tirar iniciativa)
+⚔ Start combat (roll initiative)
+
+Mov. restante: 
+Move left: 
+
+ (oculto)
+ (hidden)
+
+ PG
+ HP
+
+Siguiente
+Next
+
+Correr
+Dash
+
+Acción de correr: +
+Dash action: +
+
+ de movimiento
+ of movement
+
+Terminar
+End
+
+Fin del combate
+Combat over
+
+DADOS
+DICE
+
+Tirar
+Roll
+
+Normal
+Normal
+
+Con ventaja
+With advantage
+
+Con desventaja
+With disadvantage
+
+Escenario guardado
+Scenario saved
+
+ supera su movimiento (
+ exceeds their movement (
+
+ de más)
+ over)
+
+derrotado
+defeated
+
+malherido
+bloodied
+
+ / quedan 
+ / left 
+
+Distancia: 
+Distance: 
+
+ casillas) · a pie: 
+ squares) · on foot: 
+
+← Campaña
+← Campaign
+
+Ayuda (F1)
+Help (F1)
+
+Notas del DM (N)
+DM notes (N)
+
+Notas del DM
+DM notes
+
+Vista: Jugadores (V)
+View: Players (V)
+
+Vista: GM (V)
+View: GM (V)
+
+Cuadrícula (G)
+Grid (G)
+
+Deshacer
+Undo
+
+Casilla 
+Square 
+
+ (terreno difícil)
+ (difficult terrain)
+
+ · altura 
+ · height 
+
+Controles
+Controls
+
+Cámara: clic derecho + arrastrar = girar · rueda = zoom · clic central o WASD = desplazar · Q/E = girar\n\nMover: arrastra una ficha con el clic izquierdo. En combate se descuenta el movimiento del personaje en turno (1,5 m por casilla; terreno difícil y desniveles cuestan el doble).\n\nR = rotar · Supr = quitar · Ctrl+Z = deshacer · Ctrl+S = guardar · Espacio = siguiente turno\nV = vista de jugadores (oculta fichas ocultas, paneles del GM y la vida de los enemigos) · G = cuadrícula\n\nMedir: regla de cuadrícula del SRD, las diagonales cuentan como una casilla.\n\nDaño: los PG temporales se pierden primero. A 0 PG un personaje cae inconsciente y hace salvaciones de muerte; si el daño restante iguala o supera sus PG máximos, muere en el acto.
+Camera: right-click + drag = rotate · wheel = zoom · middle-click or WASD = pan · Q/E = rotate\n\nMove: drag a token with the left mouse button. In combat, the movement of the creature whose turn it is gets deducted (1.5 m per square; difficult terrain and height changes cost double).\n\nR = rotate · Del = remove · Ctrl+Z = undo · Ctrl+S = save · Space = next turn\nV = player view (hides hidden tokens, GM panels and enemy health) · G = grid\n\nMeasure: SRD grid rule, diagonals count as one square.\n\nDamage: temporary HP is lost first. At 0 HP a character falls unconscious and makes death saving throws; if the remaining damage equals or exceeds their max HP, they die instantly.
+
+Ataque
+Attack
+
+Daño
+Damage
+
+# ------------------------------------------------------------ visor de personajes
+Biblioteca
+Library
+
+ personajes en total
+ characters in total
+
+← Menú
+← Menu
+
++ Crear personaje
++ Create character
+
+Buscar…
+Search…
+
+Sin campañas todavía
+No campaigns yet
+
+ campaña
+ campaign
+
+ campañas
+ campaigns
+
+No hay personajes. Pulsa "+ Crear personaje".
+No characters. Press "+ Create character".
+
+Selecciona un personaje
+Select a character
+
+Jugador: 
+Player: 
+
+Arrastra una imagen sobre la
+Drop an image onto the
+
+ventana para cambiar el retrato
+window to change the portrait
+
+Campañas a las que ha asistido
+Campaigns attended
+
+Ninguna todavía. Llévalo a una campaña desde
+None yet. Bring them into a campaign from
+
+su pestaña Personajes → "Traer".
+its Characters tab → "Bring".
+
+(ya no está)
+(no longer there)
+
+Editar ficha (biblioteca)
+Edit sheet (library)
+
+Se eliminará de la biblioteca y de TODAS las campañas (
+It will be deleted from the library and from ALL campaigns (
+
+ copias). No se puede deshacer.
+ copies). This cannot be undone.
+
+Confirmar eliminación
+Confirm deletion
+
+Eliminar personaje
+Delete character
+
+ eliminado
+ deleted
+
+# ------------------------------------------------------------ retratos y avisos
+Personaje sin identificador
+Character has no identifier
+
+Formato no admitido (usa PNG o JPG)
+Unsupported format (use PNG or JPG)
+
+No existe el archivo
+File does not exist
+
+No se pudo leer la imagen
+Could not read the image
+
+No se pudo guardar el retrato
+Could not save the portrait
+
+No se pudo abrir la campaña
+Could not open the campaign
+
+Error al guardar la campaña
+Error saving the campaign
+
+Error al guardar el escenario
+Error saving the scenario
+
+Error al guardar la biblioteca
+Error saving the library
+
+# ------------------------------------------------------------ características
+Fuerza
+Strength
+
+Destreza
+Dexterity
+
+Constitución
+Constitution
+
+Inteligencia
+Intelligence
+
+Sabiduría
+Wisdom
+
+Carisma
+Charisma
+
+Fue
+Str
+
+Des
+Dex
+
+Con
+Con
+
+Int
+Int
+
+Sab
+Wis
+
+Car
+Cha
+
+# ------------------------------------------------------------ estados
+Agarrado
+Grappled
+
+Apresado
+Restrained
+
+Asustado
+Frightened
+
+Aturdido
+Stunned
+
+Cegado
+Blinded
+
+Derribado
+Prone
+
+Ensordecido
+Deafened
+
+Envenenado
+Poisoned
+
+Hechizado
+Charmed
+
+Incapacitado
+Incapacitated
+
+Inconsciente
+Unconscious
+
+Invisible
+Invisible
+
+Paralizado
+Paralyzed
+
+Petrificado
+Petrified
+
+# ------------------------------------------------------------ clases
+Bárbaro
+Barbarian
+
+Bardo
+Bard
+
+Brujo
+Warlock
+
+Clérigo
+Cleric
+
+Druida
+Druid
+
+Explorador
+Ranger
+
+Guerrero
+Fighter
+
+Hechicero
+Sorcerer
+
+Mago
+Wizard
+
+Monje
+Monk
+
+Paladín
+Paladin
+
+Pícaro
+Rogue
+
+Alquimista
+Alchemist
+
+Caballero de la muerte
+Death Knight
+
+Cazador
+Hunter
+
+Chamán
+Shaman
+
+Manitas
+Tinker
+
+Sacerdote
+Priest
+
+# ------------------------------------------------------------ especies y razas
+Dracónido
+Dragonborn
+
+Elfo
+Elf
+
+Enano
+Dwarf
+
+Gnomo
+Gnome
+
+Goliat
+Goliath
+
+Humano
+Human
+
+Mediano
+Halfling
+
+Orco
+Orc
+
+Tiefling
+Tiefling
+
+Trol
+Troll
+
+Hombre-toro
+Bull-man
+
+No-muerto
+Undead
+
+Goblin
+Goblin
+
+Renegado
+Forsaken
+
+Pandaren
+Pandaren
+
+Tauren
+Tauren
+
+Huargen
+Worgen
+
+Draenei inquebrantable
+Lightforged Draenei
+
+Krokul
+Krokul
+
+Enano Martillo Salvaje
+Wildhammer Dwarf
+
+Enano Barbabronce
+Bronzebeard Dwarf
+
+Enano Hierro Negro
+Dark Iron Dwarf
+
+Alto elfo
+High Elf
+
+Elfo de sangre
+Blood Elf
+
+Elfo de la noche
+Night Elf
+
+Nocheterna
+Nightborne
+
+Elfo del Vacío
+Void Elf
+
+Trol Lanza Negra
+Darkspear Troll
+
+Trol de hielo (Drakkari)
+Ice Troll (Drakkari)
+
+Trol de arena (Farraki)
+Sand Troll (Farraki)
+
+# tamaños (clave "Tamaño <x>" para no chocar con la especie "Mediano")
+Tamaño Pequeño
+Small
+
+Tamaño Mediano
+Medium
+
+Tamaño Mediano o Pequeño
+Medium or Small
+
+Tamaño Grande
+Large
+
+Tamaño Enorme
+Huge
+
+Tamaño Gargant.
+Gargant.
+
+# ------------------------------------------------------------ trasfondos
+Acólito
+Acolyte
+
+Criminal
+Criminal
+
+Sabio
+Sage
+
+Soldado
+Soldier
+
+# ------------------------------------------------------------ habilidades
+Acrobacias
+Acrobatics
+
+Atletismo
+Athletics
+
+Conocimiento arcano
+Arcana
+
+Engaño
+Deception
+
+Historia
+History
+
+Interpretación
+Performance
+
+Intimidación
+Intimidation
+
+Investigación
+Investigation
+
+Juego de manos
+Sleight of Hand
+
+Medicina
+Medicine
+
+Naturaleza
+Nature
+
+Percepción
+Perception
+
+Perspicacia
+Insight
+
+Persuasión
+Persuasion
+
+Religión
+Religion
+
+Sigilo
+Stealth
+
+Supervivencia
+Survival
+
+Trato con animales
+Animal Handling
+
+# ------------------------------------------------------------ armaduras
+Sin armadura
+No armor
+
+Acolchada
+Padded
+
+De cuero
+Leather
+
+De cuero tachonado
+Studded leather
+
+De pieles
+Hide
+
+Camisa de malla
+Chain shirt
+
+Cota de escamas
+Scale mail
+
+Coraza
+Breastplate
+
+Media armadura
+Half plate
+
+Cota guarnecida
+Ring mail
+
+Cota de malla
+Chain mail
+
+Armadura de bandas
+Splint
+
+Armadura de placas
+Plate
+
+# ------------------------------------------------------------ terrenos
+Hierba
+Grass
+
+Tierra
+Dirt
+
+Piedra
+Stone
+
+Arena
+Sand
+
+Agua
+Water
+
+Lava
+Lava
+
+Nieve
+Snow
+
+Madera
+Wood
+
+# ------------------------------------------------------------ catálogo de modelos
+Guerrero goblin
+Goblin warrior
+
+Esqueleto
+Skeleton
+
+Zombi
+Zombie
+
+Lobo
+Wolf
+
+Dragón rojo adulto
+Adult red dragon
+
+Pino
+Pine
+
+Árbol
+Tree
+
+Roca
+Rock
+
+Muro
+Wall
+
+Puerta
+Door
+
+Columna
+Column
+
+Barril
+Barrel
+
+Cofre
+Chest
+
+Hoguera
+Campfire
+
+Antorcha
+Torch
+
+Orco saqueador
+Orc raider
+
+Orco rastreador
+Orc tracker
+
+Trol cazador
+Troll hunter
+
+Maga
+Wizard
+
+Elfa
+Elf
+
+# ------------------------------------------------------------ bandos
+Jugadores
+Players
+
+Enemigos
+Enemies
+
+Aliados
+Allies
+
+Neutral
+Neutral
+
+# ------------------------------------------------------------ ambientaciones de las campañas predefinidas
+World of Warcraft 5e
+World of Warcraft 5e
+
+Mundo de facciones en guerra
+World of warring factions
+
+Personalizada
+Custom
+
+Personajes sin campaña
+Characters without a campaign
+
+Biblioteca de personajes
+Character library
+
+
+# --- figuras y aspecto
+Atacar
+Attack
+
+Hablar
+Talk
+
+Interactuar
+Interact
+
+Esta raza todavía no tiene figura 3D: en el tablero se usa su modelo sencillo.
+This race has no 3D figure yet: the board uses its simple model.
+
+Aspecto y equipo visible
+Appearance and visible gear
+
+Cuerpo
+Body
+
+Masculino
+Male
+
+Femenino
+Female
+
+Arma
+Weapon
+
+Sin arma
+No weapon
+
+Espada
+Sword
+
+Hacha
+Axe
+
+Maza
+Mace
+
+Martillo
+Hammer
+
+Daga
+Dagger
+
+Lanza
+Spear
+
+Bastón
+Staff
+
+Arco
+Bow
+
+Cabeza
+Head
+
+Nada
+None
+
+Casco
+Helmet
+
+Capucha
+Hood
+
+Sombrero
+Hat
+
+Corona
+Crown
+
+Capa
+Cloak
+
+Color de la ropa
+Clothing color
+
+Animación
+Animation
+
+Reposo
+Idle
+
+Caminar
+Walk
+
+Recibir golpe
+Get hit
+
+Muerte
+Death
+
+Equipo típico de su clase
+Typical gear for their class
+
+Equipo de clase aplicado (también la armadura y el escudo)
+Class gear applied (armor and shield too)

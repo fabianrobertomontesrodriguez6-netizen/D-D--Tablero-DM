@@ -1,0 +1,856 @@
+# Glosario de reglas para el GM (español)
+# Basado en el SRD 5.2.1 de Wizards of the Coast LLC, licencia CC-BY-4.0
+# (https://creativecommons.org/licenses/by/4.0/legalcode). Texto parafraseado y resumido.
+# Las entradas marcadas con la línea final "(WoW 5e)" resumen con palabras propias las reglas
+# de la conversión no oficial "World of Warcraft 5e" (obra de fans; Warcraft es marca de Blizzard
+# Entertainment). Donde esa conversión cambia o renombra una regla, prevalece su versión.
+# Nombres de características usados en todo el archivo (WoW 5e): Fuerza, Agilidad (= Destreza),
+# Aguante (= Constitución), Inteligencia, Espíritu (= Sabiduría), Carisma.
+# Formato: una entrada empieza con "@id | Categoría | Término" y sigue hasta la siguiente "@".
+
+# ===================== ESTADOS =====================
+
+@estado | Estados | Estado
+Situación temporal que sufre una criatura. Un estado no se acumula: se tiene o no se tiene (excepción: Cansancio, que va por niveles).
+Estados del SRD: Agarrado, Apresado, Asustado, Aturdido, Cansancio, Cegado, Derribado, Ensordecido, Envenenado, Hechizado, Incapacitado, Inconsciente, Invisible, Paralizado, Petrificado.
+Estados añadidos por WoW 5e: Sangrando, Ardiendo, Helado, Estrangulado, Distraído, Chamuscado, Averiado (aparatos) y Maltrecho.
+
+@agarrado | Estados | Agarrado
+Velocidad 0 y no puede aumentar.
+Desventaja en las tiradas de ataque contra cualquier objetivo que no sea quien te agarra.
+Quien te agarra puede arrastrarte o llevarte al moverse, pero cada metro le cuesta 1 m extra (salvo que seas Diminuto o dos o más tamaños menor que él).
+
+@apresado | Estados | Apresado
+Velocidad 0 y no puede aumentar.
+Las tiradas de ataque contra ti tienen ventaja; tus tiradas de ataque tienen desventaja.
+Desventaja en las tiradas de salvación de Agilidad (Destreza en D&D clásico).
+
+@asustado | Estados | Asustado
+Desventaja en pruebas de característica y tiradas de ataque mientras la fuente del miedo esté en tu línea de visión.
+No puedes acercarte voluntariamente a la fuente de tu miedo.
+
+@aturdido | Estados | Aturdido
+Tienes el estado de Incapacitado.
+Fallas automáticamente las salvaciones de Fuerza y Agilidad.
+Las tiradas de ataque contra ti tienen ventaja.
+
+@cansancio | Estados | Cansancio
+Acumulativo: cada vez que lo recibes sumas 1 nivel. Con nivel 6, mueres.
+Pruebas con d20: el resultado se reduce en 2 × tu nivel de cansancio.
+Velocidad: se reduce en 1,5 m × tu nivel de cansancio.
+Cada descanso largo elimina 1 nivel; a nivel 0 el estado termina.
+
+Resumen por nivel: 1 = −2 y −1,5 m; 2 = −4 y −3 m; 3 = −6 y −4,5 m; 4 = −8 y −6 m; 5 = −10 y −7,5 m; 6 = muerte.
+
+@cegado | Estados | Cegado
+No puedes ver y fallas automáticamente las pruebas de característica que requieran la vista.
+Las tiradas de ataque contra ti tienen ventaja; tus tiradas de ataque tienen desventaja.
+
+@derribado | Estados | Derribado
+Solo puedes moverte arrastrándote, o gastar la mitad de tu velocidad (redondeando hacia abajo) para levantarte y acabar el estado. Con velocidad 0 no puedes levantarte.
+Desventaja en tus tiradas de ataque.
+Los ataques contra ti tienen ventaja si el atacante está a 1,5 m o menos; si no, tienen desventaja.
+
+@ensordecido | Estados | Ensordecido
+No puedes oír y fallas automáticamente las pruebas de característica que requieran el oído.
+
+@envenenado | Estados | Envenenado
+Desventaja en las tiradas de ataque y en las pruebas de característica.
+
+@hechizado | Estados | Hechizado
+No puedes atacar a quien te hechizó ni elegirlo como objetivo de capacidades o efectos mágicos dañinos.
+Quien te hechizó tiene ventaja en las pruebas de característica para interactuar socialmente contigo.
+
+@incapacitado | Estados | Incapacitado
+No puedes llevar a cabo acciones, acciones adicionales ni reacciones.
+Pierdes la concentración y no puedes hablar.
+Si estás incapacitado al tirar iniciativa, tienes desventaja en la tirada.
+
+@inconsciente | Estados | Inconsciente
+Tienes los estados de Derribado e Incapacitado y sueltas lo que sujetes (al terminar sigues derribado).
+Velocidad 0. Los ataques contra ti tienen ventaja. Fallas automáticamente las salvaciones de Fuerza y Agilidad.
+Cualquier ataque que te acierte desde 1,5 m o menos es un crítico. No eres consciente de tu entorno.
+
+@invisible | Estados | Invisible
+Ventaja en la tirada de iniciativa si eres invisible al tirarla.
+No te afectan los efectos que requieren ver al objetivo, salvo que su creador pueda verte. Tu equipo también queda oculto.
+Los ataques contra ti tienen desventaja y tus ataques tienen ventaja, salvo contra criaturas que puedan verte.
+
+@paralizado | Estados | Paralizado
+Tienes el estado de Incapacitado. Velocidad 0.
+Fallas automáticamente las salvaciones de Fuerza y Agilidad.
+Los ataques contra ti tienen ventaja; cualquier impacto desde 1,5 m o menos es un crítico.
+
+@petrificado | Estados | Petrificado
+Te conviertes (con el equipo no mágico que lleves) en sustancia inanimada, normalmente piedra; tu peso se multiplica por 10 y dejas de envejecer.
+Incapacitado, velocidad 0, los ataques contra ti tienen ventaja, fallas las salvaciones de Fuerza y Agilidad.
+Resistencia a todo el daño e inmunidad al estado de Envenenado.
+
+@maltrecho | Estados | Maltrecho
+Una criatura está maltrecha cuando le queda la mitad de sus puntos de golpe o menos. No tiene efecto propio, pero activa algunas capacidades.
+En WoW 5e se trata como un estado más: muchas capacidades funcionan distinto contra objetivos maltrechos.
+(WoW 5e)
+
+@sangrando | Estados | Sangrando
+Al principio de cada uno de sus turnos la criatura pierde los puntos de golpe indicados por el efecto y deja un rastro de sangre.
+Al inicio de cada ronda puede repetir una salvación de Aguante (Constitución en D&D clásico) para acabar el efecto.
+También termina si recupera puntos de golpe iguales o superiores al doble del sangrado por ronda, o con una acción y una prueba de Espíritu (Medicina) CD 15, propia o de una criatura a 1,5 m.
+Las criaturas sin sangre pueden ser inmunes, a criterio del GM.
+(WoW 5e)
+
+@ardiendo | Estados | Ardiendo
+La criatura sufre 1d6 de daño de fuego por ronda mientras arda (o lo que indique la capacidad).
+Se apaga si ella o una criatura a 1,5 m usa una acción para sofocarlo, si se sumerge en agua, si recibe el estado Helado o si sufre al menos 3 de daño de frío.
+Sustituye al peligro de fuego del SRD (1d4) cuando el efecto lo indique.
+(WoW 5e)
+
+@helado | Estados | Helado
+Suele provocarlo la magia de frío/escarcha. La velocidad principal se reduce en 3 m hasta el inicio del siguiente turno del lanzador.
+Se acumula si procede de conjuros o capacidades distintos. Si la velocidad llega a 0, la criatura queda Apresada mientras siga en 0 (el hielo la cubre).
+Cada 3 puntos de daño de fuego recibidos eliminan una acumulación.
+(WoW 5e)
+
+@estrangulado | Estados | Estrangulado
+Una criatura que respira y a la que un ataque le impide hacerlo (agarre para estrangular, conjuro estrangular, etc.) queda silenciada: no puede hablar ni usar componentes verbales.
+Debe superar una salvación de Aguante contra CD 8 + bonificador por competencia + modificador por Fuerza del atacante o pierde de golpe todo el aire que le quedaba.
+Sin aire, sobrevive un número de rondas igual a su modificador por Aguante (mínimo 1); al inicio de su siguiente turno cae a 0 pg (moribunda) o queda inconsciente 1 hora.
+Normalmente se puede aguantar la respiración tantas rondas como la puntuación de Aguante. Para estrangular a alguien ya agarrado, el agarrador gasta todo su movimiento y fuerza la salvación (repetible).
+(WoW 5e)
+
+@distraido | Estados | Distraído
+Se aplica a quien lanza, canaliza o se concentra en un conjuro y recibe daño o un efecto que le impide concentrarse (tormenta, barco zarandeado, ataque preparado contra él...).
+Debe superar una salvación de Aguante o pierde el conjuro (y el maná gastado se desperdicia).
+CD: 10 o la mitad del daño recibido, lo que sea mayor. Si lo causa una capacidad, su CD (8 + competencia + modificador); si lo causa un conjuro, la CD del conjuro.
+(WoW 5e)
+
+@chamuscado | Estados | Chamuscado
+Suele provocarlo la magia de fuego. Reduce el daño de las armas del objetivo en 2 puntos (o, si lo inflige una criatura hostil, en su bonificador por competencia).
+(WoW 5e)
+
+@averiado | Estados | Averiado
+Estado de aparatos (armas de fuego, artilugios, explosivos, autómatas) tras una activación fallida. Se puede seguir usando, pero su tasa de avería se duplica (mínimo +1) y cada nueva avería provoca un percance aleatorio (d10: explosión, desvío, retraso, sin combustible, consumo doble, atasco, etc.).
+Se elimina con 1 hora de trabajo o al final de un descanso corto por alguien que conozca el aparato.
+(WoW 5e)
+
+# ===================== ACCIONES =====================
+
+@accion | Acciones | Acción
+En tu turno puedes llevar a cabo una acción: Atacar, Ayudar, Buscar, Correr, Destrabarse, Esconderse, Esquivar, Estudiar, Influir, Magia, Preparar una acción o Utilizar (o una acción especial de un rasgo).
+Además puedes moverte, hacer una acción adicional si algo te la concede, una reacción por ronda e interactuar con un objeto gratis.
+
+@atacar | Acciones | Atacar
+Haces una tirada de ataque con un arma o un ataque sin armas.
+Como parte de la acción puedes equiparte o desequiparte de un arma (desenvainar, recoger, envainar, soltar), antes o después del ataque.
+Si tienes Ataque adicional, puedes moverte entre los ataques.
+En WoW 5e, cada ataque de un rasgo de ataques múltiples (Ataque adicional, Celeridad...) cuenta como una "acción de ataque" independiente a efectos de golpes y disparos.
+(WoW 5e)
+
+@correr | Acciones | Correr
+Obtienes movimiento adicional igual a tu velocidad (tras modificadores) durante este turno. Ej.: velocidad 9 m → hasta 18 m.
+Puedes usar una velocidad especial (nadando, volando...) en lugar de la normal.
+
+@destrabarse | Acciones | Destrabarse
+Tu movimiento no provoca ataques de oportunidad durante el resto del turno.
+
+@esquivar | Acciones | Esquivar
+Hasta el inicio de tu siguiente turno, los ataques contra ti tienen desventaja si ves al atacante, y tienes ventaja en las salvaciones de Agilidad.
+Pierdes el beneficio si quedas Incapacitado o tu velocidad es 0.
+
+@ayudar | Acciones | Ayudar
+Prueba de característica: elige una competencia en habilidad o herramienta que tengas y un aliado cercano; tendrá ventaja en su siguiente prueba con ella (antes del inicio de tu próximo turno).
+Tirada de ataque: distraes a un enemigo a 1,5 m o menos; el siguiente ataque de un aliado contra él tiene ventaja (antes del inicio de tu próximo turno).
+También sirve para estabilizar a una criatura a 0 pg con una prueba de Espíritu (Medicina) CD 10 (ver "Estabilizar").
+
+@esconderse | Acciones | Esconderse
+Prueba de Agilidad (Sigilo) CD 15 estando en una zona muy oscura o tras cobertura de tres cuartos o completa, y fuera de la línea de visión de todo enemigo.
+Si la superas tienes el estado de Invisible mientras sigas oculto. El total de tu prueba es la CD para encontrarte con Espíritu (Percepción).
+Dejas de estar oculto si haces ruido más alto que un susurro, un enemigo te encuentra, haces una tirada de ataque o lanzas un conjuro con componente verbal.
+
+@influir | Acciones | Influir
+Intentas que un monstruo haga algo. El GM decide si está dispuesto (acepta sin prueba), no dispuesto (se niega sin prueba) o indeciso (requiere prueba).
+Prueba según el método: Carisma (Engaño, Interpretación, Intimidación o Persuasión) o Espíritu (Trato con animales) para bestias y monstruosidades.
+CD por defecto: 15 o la puntuación de Inteligencia del monstruo, la mayor. Actitud: ventaja si es amistoso, desventaja si es hostil. Si fallas, espera 24 horas antes de insistir.
+
+@magia | Acciones | Magia
+Lanzas un conjuro con tiempo de lanzamiento de una acción, o usas un rasgo u objeto mágico que requiera la acción de magia.
+Si el tiempo de lanzamiento es de 1 minuto o más, debes usar la acción de magia en cada turno y mantener la concentración; si la pierdes, el conjuro falla.
+En WoW 5e no hay espacios de conjuro: el coste se paga en maná (ver "Coste de maná").
+(WoW 5e)
+
+@preparar_accion | Acciones | Preparar una acción
+Eliges un desencadenante perceptible y la acción (o el movimiento hasta tu velocidad) con que responderás. Cuando ocurre, puedes usar tu reacción para hacerlo, antes del inicio de tu siguiente turno.
+Preparar un conjuro: se lanza ya (gastando sus recursos/maná) con tiempo de lanzamiento de una acción, y se libera con la reacción; mantenerlo requiere concentración hasta tu siguiente turno. Si la pierdes, se disipa.
+
+@buscar | Acciones | Buscar
+Prueba de Espíritu (Sabiduría en D&D clásico) para detectar algo no evidente:
+Medicina: dolencia o causa de muerte. Percepción: criatura u objeto ocultos. Perspicacia: estado mental de una criatura. Supervivencia: huellas o alimento.
+
+@estudiar | Acciones | Estudiar
+Prueba de Inteligencia para recordar o examinar información:
+Conocimiento arcano: conjuros, objetos mágicos, planos; aberraciones, autómatas, elementales, feéricos, monstruosidades.
+Historia: hechos históricos, guerras; gigantes y humanoides. Investigación: trampas, códigos, enigmas.
+Naturaleza: terreno, flora, clima; bestias, cienos, dragones, plantas. Religión: deidades, cultos; celestiales, infernales, muertos vivientes.
+
+@utilizar | Acciones | Utilizar
+Usas un objeto que requiere una acción (o una segunda interacción con un objeto en el mismo turno).
+
+@interactuar_objeto | Acciones | Interactuar con objetos
+Una vez por turno puedes interactuar gratis con un objeto o elemento del entorno durante tu movimiento o acción (abrir una puerta, coger un objeto). Una segunda interacción requiere la acción de utilizar.
+Hablar brevemente no cuesta acción; una explicación larga o persuadir sí.
+
+@accion_adicional | Acciones | Acción adicional
+Acción especial que solo puedes hacer si una regla te la concede. Máximo una por turno, en tu turno y en el momento que elijas.
+En WoW 5e la acción adicional se comparte entre luchar con el arma secundaria, lanzar un conjuro o usar un objeto, o activar un golpe/disparo.
+(WoW 5e)
+
+@reaccion | Acciones | Reacción
+Acción especial en respuesta a un desencadenante; puede ser en tu turno o en el de otro. Solo una hasta el inicio de tu siguiente turno.
+El ataque de oportunidad es la reacción disponible para todas las criaturas.
+
+@golpes_disparos | Acciones | Golpes y disparos
+Capacidades o conjuros que cuestan una acción adicional y añaden un efecto al primer ataque que acierte (o a varios, según su descripción).
+Usar un golpe impide ese turno luchar con dos armas y los ataques naturales con la mano secundaria. Puedes decidir en cada ataque si aplicas el efecto o lo reservas hasta que expire.
+Los "disparos" son golpes restringidos a armas a distancia (p. ej., flechas encantadas que añaden daño vil durante 1 minuto).
+(WoW 5e)
+
+@posturas | Acciones | Posturas
+Capacidades o conjuros que se activan con una acción o acción adicional y dan un beneficio mientras estés consciente y actuando.
+Suelen restringir el movimiento (moverte menos de la mitad de tu velocidad, o moverte constantemente). Solo puedes beneficiarte de una postura a la vez.
+(WoW 5e)
+
+# ===================== COMBATE =====================
+
+@iniciativa | Combate | Iniciativa
+Al empezar el combate cada participante hace una prueba de Agilidad; se actúa de mayor a menor. El GM tira una vez por cada grupo de monstruos idénticos.
+Puntuación de iniciativa (alternativa sin tirar): 10 + modificador por Agilidad; +5 con ventaja, −5 con desventaja.
+
+@sorpresa | Combate | Sorpresa
+Si el inicio del combate pilla desprevenida a una criatura (p. ej., atacada por alguien escondido), está sorprendida y tiene desventaja en su tirada de iniciativa.
+
+@turno_combate | Combate | Turno de combate
+En tu turno: moverte hasta tu velocidad (puedes dividir el movimiento antes y después de la acción), una acción, una acción adicional si dispones de ella, una interacción gratuita con un objeto y comunicarte brevemente.
+Una ronda dura unos 6 segundos. El combate termina cuando un bando es derrotado, huye, se rinde o ambos lo acuerdan.
+
+@ataque_oportunidad | Combate | Ataque de oportunidad
+Cuando una criatura que puedes ver sale de tu alcance usando su movimiento, acción, acción adicional o reacción, puedes usar tu reacción para hacer un ataque cuerpo a cuerpo (arma o sin armas) justo antes de que salga.
+No lo provocan el teletransporte ni ser movido sin gastar movimiento/acción (empujones, caídas, explosiones). Se evita con Destrabarse.
+
+@clase_armadura | Combate | Clase de armadura (CA)
+Número objetivo de las tiradas de ataque. CA base: 10 + modificador por Agilidad. Si una regla da otro cálculo de CA base (armadura, Defensa sin armadura...), eliges solo uno. El escudo suma +2.
+
+@cobertura | Combate | Cobertura
+Media (+2 a CA y salvaciones de Agilidad): otra criatura u objeto cubre al menos la mitad.
+Tres cuartos (+5 a CA y salvaciones de Agilidad): un objeto cubre al menos tres cuartos.
+Completa: no puede ser objetivo directo de ataques ni conjuros.
+Solo cuenta si el ataque viene del otro lado; no se suman, se aplica la mejor.
+
+@critico | Combate | Crítico
+Un 20 natural en una tirada de ataque acierta siempre, sin importar modificadores ni CA.
+Daño: tira dos veces todos los dados de daño del ataque (incluidos extra como Ataque furtivo) y suma los modificadores una sola vez.
+Un 1 natural siempre falla.
+
+@ataques_distancia | Combate | Ataques a distancia
+Alcance normal / largo: más allá del normal, desventaja; más allá del largo, imposible.
+Si haces un ataque a distancia (arma, conjuro u otro) estando a 1,5 m o menos de un enemigo que te ve y no está incapacitado, tienes desventaja.
+
+@atacantes_ocultos | Combate | Atacantes y objetivos que no se ven
+Atacar a un objetivo que no puedes ver: desventaja (si no está donde apuntas, fallas automáticamente).
+Atacar a un objetivo que no puede verte: ventaja.
+Si estabas escondido, al atacar revelas tu posición, aciertes o no.
+
+@alcance | Combate | Alcance
+Una criatura tiene un alcance cuerpo a cuerpo de 1,5 m salvo que una regla diga otra cosa (armas con la propiedad "alcance" suman 1,5 m).
+
+@ataque_sin_armas | Combate | Ataque sin armas
+Golpe con el cuerpo contra un objetivo a 1,5 m. Elige una opción:
+Daño: ataque con Fuerza + competencia; si aciertas, daño contundente = 1 + modificador por Fuerza.
+Agarre: el objetivo supera una salvación de Fuerza o Agilidad (a su elección) o queda Agarrado. CD = 8 + mod. Fuerza + competencia. Máximo un tamaño mayor que tú y necesitas una mano libre.
+Empujón: misma salvación y CD; si falla, lo empujas 1,5 m o lo derribas. Máximo un tamaño mayor que tú.
+
+@agarrar | Combate | Agarrar
+Se suele iniciar con un ataque sin armas (ver arriba). Una mano (o parte del cuerpo) por criatura agarrada.
+Escapar: con su acción, el agarrado hace una prueba de Fuerza (Atletismo) o Agilidad (Acrobacias) contra la CD del agarre.
+También termina si el agarrador queda Incapacitado, si la distancia supera su alcance, o si lo suelta (sin acción).
+Moverse con la presa: cada metro cuesta 1 m extra, salvo presa Diminuta o dos tamaños menor.
+
+@empujon | Combate | Empujón
+Opción del ataque sin armas: salvación de Fuerza o Agilidad contra 8 + mod. Fuerza + competencia; si falla, la empujas 1,5 m o la derribas. Objetivo como mucho un tamaño mayor.
+
+@atar | Combate | Atar (cuerda o cadena)
+Puedes atar a otra criatura con cuerda, cadena o similar para limitar su movimiento sin apresarla ni agarrarla.
+Con dos criaturas unidas, una puede usar la opción de empujón para acercar a la otra (la misma distancia que la empujaría) en lugar de alejarla.
+Con un garfio de abordaje: un ataque a distancia que acierte la ata, y con tu acción del turno siguiente la arrastras hacia ti.
+(WoW 5e)
+
+@absorber_derribo | Combate | Resistir el derribo
+Regla opcional: cuando por masa, peso o centro de gravedad no tenga sentido derribar a una criatura (un gigante o una criatura mucho mayor que quien lo intenta), el GM puede cambiar la salvación de Agilidad contra el derribo por una de Fuerza, y conceder ventaja si las circunstancias lo justifican.
+(WoW 5e)
+
+@dano_atravesar | Combate | Atravesar criaturas (daño sobrante)
+Regla opcional para hordas: si un ataque cuerpo a cuerpo reduce a 0 pg a una criatura que no estaba herida, el daño sobrante pasa a otra criatura a tu alcance si la tirada de ataque original también la habría acertado. Se repite mientras siga derribando criaturas ilesas.
+(WoW 5e)
+
+@armas_improvisadas | Combate | Armas improvisadas
+Cualquier objeto usado como arma (o un arma usada de forma no prevista). No sumas competencia al ataque; daño 1d4 de un tipo apropiado; arrojada, alcance 6/18 m.
+Si se parece a un arma real, el GM puede tratarla como esa arma (la pata de una mesa como un garrote).
+
+@combate_montado | Combate | Combate montado
+Montura: criatura voluntaria al menos un tamaño mayor que el jinete. Montar o desmontar cuesta la mitad de tu velocidad (criatura a 1,5 m).
+Montura controlada (entrenada): actúa en tu iniciativa y solo puede Correr, Destrabarse o Esquivar. Montura independiente: conserva su iniciativa y actúa a su criterio.
+Si mueven a la montura contra su voluntad, o derriban a ti o a ella: salvación de Agilidad CD 10 o caes Derribado a 1,5 m.
+
+@combate_bajo_agua | Combate | Combate bajo el agua
+Ataque cuerpo a cuerpo con arma sin velocidad nadando: desventaja, salvo armas perforantes.
+Ataque a distancia con arma: falla automáticamente más allá del alcance normal y tiene desventaja dentro de él.
+Todo lo que esté bajo el agua tiene resistencia al daño de fuego.
+
+@noquear | Combate | Noquear a una criatura
+Al reducir a 0 pg a una criatura con un ataque cuerpo a cuerpo, puedes dejarla con 1 pg e Inconsciente. Inicia un descanso corto y se despierta al terminarlo, o antes si recupera pg o alguien la atiende con una acción y una prueba de Espíritu (Medicina) CD 10.
+
+@tipos_dano | Combate | Tipos de daño
+Físicos: contundente, cortante, perforante. Elementales: ácido, frío (escarcha/hielo), fuego, relámpago. Mágicos: arcano, sagrado, sombra, vil, trueno. Otros: veneno, psíquico. Mixto: conmoción (mitad contundente, mitad trueno).
+Equivalencias con D&D clásico: arcano = fuerza; sagrado = radiante; sombra = necrótico; vil = necrótico de origen demoníaco (nuevo).
+Los tipos no tienen reglas propias; importan para resistencias, vulnerabilidades e inmunidades.
+(WoW 5e)
+
+@clases_dano | Combate | Clases de daño
+Daño físico: contundente, perforante, cortante. Daño elemental: ácido, frío, fuego, relámpago. Daño mágico: arcano, sagrado, sombra, trueno y vil.
+Muchas capacidades (p. ej., la resistencia de los incorpóreos) se refieren a estas clases. El daño mixto se divide en sus mitades antes de aplicar resistencias.
+(WoW 5e)
+
+@dano_arcano | Combate | Daño arcano
+Energía mágica pura en forma dañina (misiles arcanos, arma espiritual...). Sustituye al daño de fuerza del D&D clásico: todo lo que causaba daño de fuerza causa daño arcano.
+(WoW 5e)
+
+@dano_sagrado | Combate | Daño sagrado
+Poder divino (la Luz) enfocado para dañar o sanar, como golpe de cruzado o luz sagrada. Sustituye al daño radiante.
+Los conjuros sagrados con el descriptor [curación] pueden, a elección del lanzador, curar a un ser vivo en lugar de dañarlo.
+(WoW 5e)
+
+@dano_sombra | Combate | Daño de sombra
+Opuesto a la Luz; procede de seres oscuros como los señores del Vacío (espiral de muerte, golpe rúnico). Sustituye al daño necrótico.
+Los efectos de sombra con [curación] pueden curar solo a muertos vivientes y demonios, y dañar a los demás.
+(WoW 5e)
+
+@dano_vil | Combate | Daño vil
+Tipo nuevo: magia semiconsciente, destructiva y corruptora alimentada por demonios y la Legión Ardiente (orbe de aniquilación, explosión demoníaca). Lo que en D&D sería daño necrótico de origen demoníaco pasa a ser vil.
+(WoW 5e)
+
+@dano_conmocion | Combate | Daño de conmoción
+Daño mixto: la mitad contundente y la mitad de trueno, típico de explosivos. Divide el daño en sus dos mitades antes de aplicar resistencias.
+(WoW 5e)
+
+@descriptor_curacion | Combate | Descriptor [curación]
+Los conjuros con [curación] que causan daño sagrado permiten elegir entre curar a un ser vivo o dañar. Los de daño de sombra con [curación] solo curan a muertos vivientes o demonios. Sin el descriptor, solo dañan.
+Los conjuros que restauran pg nunca cuestan menos de 1 punto de maná.
+(WoW 5e)
+
+@resistencia | Combate | Resistencia
+El daño de ese tipo se reduce a la mitad (redondeando hacia abajo). Varias resistencias al mismo daño cuentan como una.
+
+@vulnerabilidad | Combate | Vulnerabilidad
+El daño de ese tipo se duplica. Varias vulnerabilidades al mismo daño cuentan como una.
+
+@inmunidad | Combate | Inmunidad
+Inmunidad a un tipo de daño: no recibes daño de ese tipo. Inmunidad a un estado: no te afecta.
+
+@orden_dano | Combate | Orden de aplicación del daño
+1.º bonificadores, penalizadores y multiplicadores; 2.º resistencia; 3.º vulnerabilidad.
+Ej.: 28 de fuego, aura −5 → 23; resistencia → 11; vulnerabilidad → 22.
+Daño a varios objetivos a la vez: se tira una vez para todos. Salvación con "mitad de daño": la mitad redondeando hacia abajo.
+
+@umbral_dano | Combate | Umbral de daño
+Una criatura u objeto con umbral de daño es inmune a cualquier golpe o efecto cuyo daño no lo iguale o supere; si lo alcanza, recibe todo el daño. Ej.: umbral 10 → 9 de daño no hace nada, 11 de daño se aplica entero.
+
+@romper_objetos | Combate | Romper objetos
+CA de objetos: 11 tela/papel/cuerda; 13 cristal/vidrio/hielo; 15 madera; 17 piedra; 19 hierro/acero; 21 mithral; 23 adamantina (en WoW, también arcanita).
+PG (frágil/resistente): Diminuto 2 (1d4)/5 (2d4); Pequeño 3 (1d6)/10 (3d6); Mediano 4 (1d8)/18 (4d8); Grande 5 (1d10)/27 (5d10). Objetos Enormes o mayores: divídelos en secciones.
+Los objetos son inmunes al daño psíquico y de veneno y fallan todas las salvaciones. Objetos muy frágiles se rompen automáticamente con Atacar o Utilizar.
+
+@entrenamiento_armaduras | Combate | Entrenamiento con armaduras
+Si llevas armadura ligera, media o pesada sin entrenamiento: desventaja en toda prueba con d20 de Fuerza o Agilidad y no puedes lanzar conjuros. Con un escudo sin entrenamiento no obtienes su bonificador a la CA.
+
+# ===================== PRUEBAS Y TIRADAS =====================
+
+@prueba_d20 | Pruebas y tiradas | Prueba con d20
+Engloba las pruebas de característica, las tiradas de ataque y las tiradas de salvación: d20 + modificador por característica + bonificador por competencia (si procede) + otros, contra una CD o CA.
+El GM decide cuándo hace falta tirar.
+
+@caracteristicas | Pruebas y tiradas | Puntuaciones de característica
+Seis características: Fuerza (Fue), Agilidad (Agi; Destreza en D&D clásico), Aguante (Agu; Constitución), Inteligencia (Int), Espíritu (Esp; Sabiduría) y Carisma (Car).
+Modificador = (puntuación − 10) / 2, redondeando hacia abajo: 1 → −5; 8-9 → −1; 10-11 → +0; 12-13 → +1; 14-15 → +2; 16-17 → +3; 18-19 → +4; 20 → +5.
+WoW 5e ofrece dos métodos de generación: Foco y defecto (una a 18, otra a 8, el resto a 10 y 16 puntos a repartir) y Tirada heroica (2d6 + 6 por característica).
+(WoW 5e)
+
+@habilidades | Pruebas y tiradas | Habilidades
+Fuerza: Atletismo. Agilidad: Acrobacias, Juego de manos, Sigilo.
+Inteligencia: Conocimiento arcano, Historia, Investigación, Naturaleza, Religión.
+Espíritu: Medicina, Percepción, Perspicacia, Supervivencia, Trato con animales.
+Carisma: Engaño, Interpretación, Intimidación, Persuasión.
+Con competencia en una habilidad sumas tu bonificador por competencia a las pruebas asociadas.
+
+@prueba_caracteristica | Pruebas y tiradas | Prueba de característica
+Prueba con d20 que representa usar una característica (y quizá una habilidad o herramienta) para superar un desafío. Se compara con una CD.
+Pruebas enfrentadas: ambos tiran y gana el resultado más alto; en empate se mantiene la situación.
+
+@clase_dificultad | Pruebas y tiradas | Clase de dificultad (CD)
+Número objetivo de pruebas de característica y salvaciones.
+Muy fácil 5 · Fácil 10 · Media 15 · Difícil 20 · Muy difícil 25 · Casi imposible 30.
+
+@tirada_salvacion | Pruebas y tiradas | Tirada de salvación
+Intento de evitar o resistir una amenaza: d20 + modificador de la característica + competencia si la tienes en esa salvación. Solo se hace cuando una regla lo pide; puedes decidir fallarla a propósito.
+Una criatura sin la puntuación de característica pedida falla automáticamente.
+
+@tirada_ataque | Pruebas y tiradas | Tirada de ataque
+d20 + modificador (Fuerza cuerpo a cuerpo, Agilidad a distancia o armas sutiles, característica de lanzamiento para conjuros) + competencia; acierta si iguala o supera la CA. 20 natural = crítico; 1 natural = fallo.
+
+@ventaja | Pruebas y tiradas | Ventaja
+Tira 2d20 y usa el más alto. Varias ventajas no se acumulan; una ventaja y una desventaja en la misma tirada se anulan (sin importar cuántas de cada haya).
+
+@desventaja | Pruebas y tiradas | Desventaja
+Tira 2d20 y usa el más bajo. Varias desventajas no se acumulan; ventaja y desventaja se anulan.
+
+@competencia | Pruebas y tiradas | Bonificador por competencia
+Se suma a pruebas con d20 de habilidades, herramientas, armas o salvaciones en las que seas competente; nunca más de una vez por tirada.
+Por nivel: 1-4 → +2; 5-8 → +3; 9-12 → +4; 13-16 → +5; 17-20 → +6.
+En WoW 5e el bonificador también determina cuántos trucos conoces.
+(WoW 5e)
+
+@pericia | Pruebas y tiradas | Pericia
+En una habilidad (o herramienta) con pericia duplicas el bonificador por competencia. No se puede tener pericia dos veces en lo mismo.
+
+@percepcion_pasiva | Pruebas y tiradas | Percepción pasiva
+10 + bonificador total a Espíritu (Percepción); +5 con ventaja, −5 con desventaja. El GM la usa para ver si alguien nota algo sin tirar.
+
+@inspiracion_heroica | Pruebas y tiradas | Inspiración heroica
+Si la tienes, puedes gastarla para repetir cualquier dado justo después de tirarlo, y debes usar el nuevo resultado. Solo se puede tener una: si recibes otra, la pierdes salvo que se la des a otro personaje jugador que no tenga.
+
+@cd_conjuros | Pruebas y tiradas | CD de salvación y ataque de conjuros
+CD de salvación de conjuros = 8 + modificador por característica de lanzamiento + bonificador por competencia.
+Bonificador de ataque de conjuro = modificador por característica de lanzamiento + bonificador por competencia.
+CD de una capacidad: 8 + competencia + modificador de la característica indicada.
+
+@redondear | Pruebas y tiradas | Redondear hacia abajo
+Al dividir o multiplicar, redondea siempre hacia abajo (aunque el decimal sea 0,5 o más), salvo que una regla diga lo contrario.
+
+# ===================== MOVIMIENTO Y ENTORNO =====================
+
+@velocidad | Movimiento y entorno | Velocidad
+Distancia que puedes recorrer en tu turno. Puedes dividirla antes y después de tu acción.
+Con varias velocidades (caminar, nadar, trepar, volar, excavar) puedes alternar: resta lo ya recorrido de la nueva velocidad. Ej.: caminar 9 m y volar 12 m → volar 3, caminar 3, volar 6.
+Si un efecto modifica tu velocidad, modifica igual todas tus velocidades especiales.
+
+@terreno_dificil | Movimiento y entorno | Terreno difícil
+Cada metro cuesta 1 m adicional (1,5 m de terreno difícil cuestan 3 m). No se acumula.
+Ejemplos: criatura no aliada ni Diminuta; muebles de tu tamaño; escombros, hielo, maleza, nieve espesa; líquido entre espinillas y cintura; abertura estrecha; pendiente de 20° o más.
+
+@moverse_entre_criaturas | Movimiento y entorno | Moverse alrededor de criaturas
+Puedes atravesar el espacio de un aliado, de una criatura Incapacitada, de una Diminuta o de una dos tamaños mayor o menor que tú. El espacio de otra criatura es terreno difícil salvo que sea aliada o Diminuta.
+No puedes acabar el movimiento voluntariamente en un espacio ocupado; si acabas el turno así, quedas Derribado (salvo que seas Diminuto o más grande que la otra).
+
+@tirarse_suelo | Movimiento y entorno | Tirarse al suelo
+En tu turno puedes quedar Derribado voluntariamente sin gastar acción ni movimiento (no si tu velocidad restante es 0). Levantarse cuesta la mitad de tu velocidad.
+
+@arrastrarse | Movimiento y entorno | Arrastrarse
+Cada metro cuesta 1 m extra (2 m extra en terreno difícil).
+
+@trepar | Movimiento y entorno | Trepar
+Cada metro cuesta 1 m extra (2 m extra en terreno difícil), salvo que tengas velocidad trepando. Superficies resbaladizas o sin asideros: Fuerza (Atletismo) CD 15 a criterio del GM.
+
+@nadar | Movimiento y entorno | Nadar
+Cada metro cuesta 1 m extra (2 m extra en terreno difícil), salvo que tengas velocidad nadando. Aguas revueltas: Fuerza (Atletismo) CD 15 a criterio del GM.
+
+@salto_longitud | Movimiento y entorno | Salto de longitud
+Con 3 m de carrerilla saltas hasta 30 cm × tu puntuación de Fuerza; sin carrerilla, la mitad. Cada metro saltado cuesta movimiento.
+Aterrizar en terreno difícil: Agilidad (Acrobacias) CD 10 o caes Derribado. Superar un obstáculo de hasta 1/4 de la distancia: Fuerza (Atletismo) CD 10.
+
+@salto_altura | Movimiento y entorno | Salto de altura
+Con 3 m de carrerilla subes 90 cm + 30 cm × modificador por Fuerza (mínimo 0); sin carrerilla, la mitad. Cada metro cuesta movimiento.
+Alcanzas con las manos la altura del salto + 1,5 veces tu estatura.
+
+@volar | Movimiento y entorno | Volar
+Con velocidad volando puedes mantenerte en el aire hasta aterrizar, caer o morir. Caes si quedas Derribado o Incapacitado, o si tu velocidad volando llega a 0, salvo que puedas levitar (flotar).
+
+@velocidades_especiales | Movimiento y entorno | Velocidades especiales
+Velocidad excavando: atraviesas arena, tierra, lodo o hielo (no roca sólida sin un rasgo).
+Velocidad nadando / trepando: nadas o trepas sin coste extra.
+Velocidad volando: ver "Volar".
+
+@teletransporte | Movimiento y entorno | Teletransporte
+Desapareces y reapareces en otro lugar sin atravesar el espacio intermedio. No gasta movimiento (salvo que se indique) y nunca provoca ataques de oportunidad. Te llevas tu equipo, pero no a quien toques salvo que el efecto lo diga. Si el destino está ocupado, apareces en el espacio libre más cercano que elijas.
+
+@movimiento_incorporeo | Movimiento y entorno | Incorpóreo
+En el universo Warcraft no existe el Plano Etéreo: todo movimiento "etéreo" pasa a ser movimiento incorpóreo.
+Las criaturas incorpóreas tienen resistencia al daño físico y elemental (no al mágico: arcano, sagrado, vil, sombra y trueno).
+Pueden atravesar objetos sólidos (como terreno difícil), pero sufren 5 (1d10) de daño arcano si terminan el turno dentro de uno. Son invisibles por naturaleza, pero no silenciosas.
+No pueden atacar a criaturas corpóreas ni lanzar conjuros, aunque sí interactuar con efectos de fuerza (empujar, conjuros o armas de fuerza), que además les impiden el paso.
+(WoW 5e)
+
+@caidas | Movimiento y entorno | Caídas
+1d6 de daño contundente por cada 3 m de caída, hasta 20d6; aterrizas Derribado salvo que evites el daño.
+Caer al agua: con tu reacción, Fuerza (Atletismo) o Agilidad (Acrobacias) CD 15 para entrar bien; si la superas, mitad de daño.
+
+@asfixia | Movimiento y entorno | Asfixia
+Puedes aguantar la respiración 1 + modificador por Aguante minutos (mínimo 30 segundos). Sin aire o ahogándote, sumas 1 nivel de Cansancio al final de cada turno. Al recuperar el aliento pierdes todos esos niveles.
+Para asfixia causada por ataques en combate, ver el estado Estrangulado (WoW 5e).
+
+@deshidratacion | Movimiento y entorno | Deshidratación
+Agua diaria: Diminuto 1 l; Pequeño y Mediano 4 l; Grande 16 l; Enorme 64 l; Gargantuesco 256 l.
+Si bebes menos de la mitad, 1 nivel de Cansancio al final del día; no se recupera hasta beber la cantidad completa.
+
+@desnutricion | Movimiento y entorno | Desnutrición
+Comida diaria: Diminuto 125 g; Pequeño y Mediano 0,5 kg; Grande 2 kg; Enorme 8 kg; Gargantuesco 32 kg.
+Si comes menos de la mitad: salvación de Aguante CD 10 o 1 nivel de Cansancio. Tras 5 días sin comer, 1 nivel automático al final del quinto día y otro cada día más. No se recupera hasta comer lo necesario.
+
+@fuego_peligro | Movimiento y entorno | Fuego (peligro)
+Una criatura u objeto en llamas sufre 1d4 de daño de fuego al principio de cada turno. Con una acción puedes apagarte tirándote al suelo (quedas Derribado) y rodando; también se apaga al empaparse o sumergirse.
+WoW 5e usa además el estado Ardiendo (1d6 por ronda) para efectos que lo indiquen.
+
+@luz_brillante | Movimiento y entorno | Luz brillante
+Iluminación normal: se ve con normalidad.
+
+@luz_tenue | Movimiento y entorno | Luz tenue
+Penumbra, crepúsculo, borde de una antorcha. Crea una zona ligeramente oscura.
+
+@oscuridad | Movimiento y entorno | Oscuridad
+Noche sin luna, interior sin luz, oscuridad mágica. Crea una zona muy oscura.
+
+@ligeramente_oscuro | Movimiento y entorno | Ligeramente oscuro
+Luz tenue, niebla poco densa, follaje moderado. Desventaja en las pruebas de Espíritu (Percepción) que dependan de la vista.
+
+@muy_oscuro | Movimiento y entorno | Muy oscuro
+Oscuridad, niebla densa, follaje espeso. Al intentar ver algo en esa zona tienes el estado de Cegado.
+
+@vision_oscuridad | Movimiento y entorno | Visión en la oscuridad
+Dentro de su alcance ves con luz tenue como si fuera brillante, y en la oscuridad como si fuera luz tenue (solo en tonos de gris).
+
+@vision_ciega | Movimiento y entorno | Visión ciega
+Dentro de su alcance percibes sin usar la vista: ves todo lo que no tenga cobertura completa, aunque estés Cegado o a oscuras, incluidas criaturas Invisibles.
+
+@sentir_vibraciones | Movimiento y entorno | Sentir vibraciones
+Localizas criaturas y objetos en movimiento dentro del alcance si tú y ellos tocáis la misma superficie o líquido. No detecta nada en el aire y no es visión.
+
+@vision_verdadera | Movimiento y entorno | Visión verdadera
+Dentro de su alcance ves en la oscuridad normal y mágica, ves criaturas y objetos invisibles, las ilusiones visuales te parecen transparentes (superas sus salvaciones) y distingues la forma verdadera de lo transformado por magia. También percibes a las criaturas incorpóreas (en D&D clásico, el Plano Etéreo).
+
+@tamano_espacio | Movimiento y entorno | Tamaño y espacio
+Diminuto: 0,75 × 0,75 m (4 por casilla). Pequeño y Mediano: 1,5 × 1,5 m (1 casilla). Grande: 3 × 3 m (2×2 casillas). Enorme: 4,5 × 4,5 m (3×3). Gargantuesco: 6 × 6 m (4×4).
+
+@capacidad_carga | Movimiento y entorno | Capacidad de carga
+Máximo transportable / arrastrar, levantar o empujar: Diminuto Fue × 3,75 kg / × 7,5 kg; Pequeño y Mediano Fue × 7,5 kg / × 15 kg; Grande Fue × 15 / × 30 kg; Enorme Fue × 30 / × 60 kg; Gargantuesco Fue × 60 / × 120 kg.
+Si arrastras, levantas o empujas más de lo que puedes cargar, tu velocidad no supera 1,5 m.
+
+@ritmo_viaje | Movimiento y entorno | Ritmo de viaje
+Rápido: 120 m/min, 6 km/h, 45 km/día; desventaja en Espíritu (Percepción o Supervivencia) y Agilidad (Sigilo).
+Normal: 90 m/min, 4,5 km/h, 36 km/día; desventaja en Agilidad (Sigilo).
+Lento: 60 m/min, 3 km/h, 27 km/día; ventaja en Espíritu (Percepción o Supervivencia).
+A caballo se puede ir al doble durante 1 hora (luego la montura necesita descanso). Un buen camino sube el ritmo máximo un grado; un viajero a mitad de velocidad obliga a ir lento.
+
+@terreno_viaje | Movimiento y entorno | Terreno de viaje (ritmo máximo)
+Rápido: glacial (con esquís o equipo adecuado), pradera. Normal: bosque, colina, costa, desierto, Infraoscuridad, localidad. Lento: montaña, pantano. Acuático: depende del vehículo.
+Movimiento especial: km/h = velocidad (m) ÷ 2; km/día = km/h × horas (normalmente 8); rápido × 4/3, lento × 2/3. Volando o ignorando el terreno difícil siempre se puede ir rápido.
+
+@viaje_largo | Movimiento y entorno | Viaje largo (marcha forzada)
+Al final de cada hora de viaje más allá de 8 horas: salvación de Aguante CD 10 + 1 por cada hora extra, o 1 nivel de Cansancio.
+
+@espacio_ocupado | Movimiento y entorno | Espacio ocupado / sin ocupar
+Un espacio está ocupado si hay una criatura en él o está completamente lleno de objetos; si no, está sin ocupar.
+
+@derrumbe | Movimiento y entorno | Derrumbe de estructuras
+Una estructura que se derrumba afecta a las criaturas a una distancia igual a la mitad de su altura: salvación de Agilidad o 5d6 contundente, Derribado y enterrado (escapar: acción y Fuerza (Atletismo) CD 20). Si la supera, mitad de daño y ni cae ni queda enterrado.
+(WoW 5e)
+
+# ===================== MAGIA =====================
+
+@conjuro | Magia | Conjuro
+Efecto mágico con nivel (0 a 9), tiempo de lanzamiento, alcance, componentes y duración. En WoW 5e los conjuros se pagan con maná en lugar de espacios de conjuro y deben estar preparados (ver "Maná").
+(WoW 5e)
+
+@truco | Magia | Truco
+Conjuro de nivel 0. No cuesta maná (en D&D clásico, no gasta espacio de conjuro). En WoW 5e puedes conocer tantos trucos como tu bonificador por competencia.
+(WoW 5e)
+
+@ritual | Magia | Ritual
+Un conjuro con la etiqueta "ritual" que tengas preparado puede lanzarse como ritual: tarda 10 minutos más y no gasta recursos (ni espacio de conjuro ni maná). No se puede lanzar a nivel superior como ritual.
+
+@componentes | Magia | Componentes de conjuro
+Verbal (V): pronunciar palabras; imposible si no puedes hablar (p. ej., Estrangulado o silenciado).
+Somático (S): gestos; requiere una mano libre (puede ser la que sostiene el canalizador).
+Material (M): materiales concretos; un canalizador o bolsa de componentes los sustituye salvo que tengan coste indicado o se consuman.
+
+@canalizador | Magia | Canalizador mágico
+Objeto (orbe, varita, símbolo sagrado, tótem...) que algunas clases pueden usar en lugar de componentes materiales sin coste que no se consumen.
+
+@concentracion | Magia | Concentración
+Algunos efectos requieren concentración; si la pierdes, terminan. Puedes dejarla cuando quieras (sin acción).
+Se rompe al empezar otro efecto de concentración, al quedar Incapacitado o al morir.
+Al recibir daño: salvación de Aguante, CD 10 o la mitad del daño (lo mayor; en el SRD máximo 30). En WoW 5e esto se trata con el estado Distraído.
+Concentración (parcial), WoW 5e: estos conjuros pueden mantenerse a la vez que otro conjuro de concentración, incluso otro parcial.
+(WoW 5e)
+
+@ataque_conjuro | Magia | Ataque de conjuro
+Tirada de ataque hecha como parte de un conjuro u otro efecto mágico: modificador de lanzamiento + competencia.
+
+@areas_efecto | Magia | Áreas de efecto
+Formas: cilindro, cono, cubo, emanación, esfera y línea. Todas parten de un punto de origen; un punto queda fuera del área si todas las líneas rectas desde el origen están bloqueadas por cobertura completa.
+Si el creador sitúa el área en un punto que no ve tras una obstrucción, el origen se desplaza al lado más cercano de la obstrucción.
+
+@cilindro | Magia | Cilindro (área)
+Se extiende desde el centro de su base (superior o inferior). El efecto indica radio y altura. El origen está incluido.
+
+@cono | Magia | Cono (área)
+Se extiende desde el origen en la dirección elegida; su anchura en cada punto es igual a la distancia al origen (a 4,5 m, mide 4,5 m de ancho). El origen no está incluido salvo que el creador quiera.
+
+@cubo | Magia | Cubo (área)
+El origen está en cualquier punto de una cara; el efecto indica la longitud del lado. El origen no está incluido salvo que el creador quiera.
+
+@emanacion | Magia | Emanación (área)
+Se extiende en todas direcciones desde una criatura u objeto y se mueve con él (salvo efectos instantáneos o fijos). El origen no está incluido salvo que el creador quiera.
+
+@esfera | Magia | Esfera (área)
+Se extiende desde el origen en todas direcciones; el efecto indica el radio. El origen está incluido.
+
+@linea | Magia | Línea (área)
+Trayectoria recta desde el origen con la longitud y anchura indicadas. El origen no está incluido salvo que el creador quiera.
+
+@mana | Magia | Maná
+Sustituye a los espacios de conjuro. Al obtener la capacidad de lanzar conjuros, ganas una reserva de puntos de maná = 2 × tu puntuación de característica de lanzamiento + tu nivel de lanzador.
+Ej.: mago con Inteligencia 16 y nivel de lanzador 5 → 37 de maná.
+Lanzar un conjuro gasta su coste; si no tienes suficiente, el conjuro falla (salvo que cueste 0, o uses "Lanzar sin maná"). Los demonios siempre tienen reserva de maná (con su mejor característica mental).
+(WoW 5e)
+
+@coste_mana | Magia | Coste de maná
+El conjuro del nivel más alto al que tienes acceso cuesta 16 de maná. Cada nivel por debajo cuesta 3 menos, con un mínimo igual al nivel del conjuro. Los trucos no cuestan maná.
+Ej.: nivel de lanzador 5 (acceso a nivel 3): nivel 3 = 16, nivel 2 = 13, nivel 1 = 10. Nivel de lanzador 13 (acceso a nivel 7): 7.º = 16, 6.º = 13, 5.º = 10, 4.º = 7, 3.º = 4, 2.º = 2, 1.º = 1.
+Los conjuros de nivel 7, 8 y 9 no pueden repetirse hasta tras un descanso corto, aunque te quede maná. Los conjuros que restauran pg nunca cuestan menos de 1.
+(WoW 5e)
+
+@nivel_lanzador | Magia | Nivel de lanzador
+Determina el nivel máximo de conjuro al que accedes: niveles de lanzador 1/3/5/7/9/11/13/15/17 → conjuros de nivel 1/2/3/4/5/6/7/8/9 (máximo = nivel de lanzador ÷ 2 redondeando hacia arriba).
+Lanzadores completos (mago, sacerdote...) ganan 1 nivel de lanzador por nivel de clase; los medios (paladín, cazador, pícaro de sutileza) 0,5 por nivel, redondeando hacia arriba. El cazador lanza conjuros a partir del nivel 2.
+Multiclase: suma los niveles de lanzador de todas las clases; una sola reserva de maná; solo puedes lanzar de cada lista hasta el nivel máximo de esa lista.
+(WoW 5e)
+
+@conjuros_preparados | Magia | Conjuros preparados
+Puedes tener preparados tantos conjuros como tu nivel de lanzador + modificador por característica de lanzamiento, de cualquier nivel al que tengas acceso. Los conjuros "siempre preparados" no cuentan para el límite.
+Formas de obtener conjuros: al nivel 1 (libro inicial), 2 conjuros por cada nivel ganado, copiarlos de libros o pergaminos, investigarlos (tiempo libre) o tutela de otro lanzador o ser poderoso.
+(WoW 5e)
+
+@libro_conjuros | Magia | Libro de conjuros
+En WoW 5e todos los lanzadores necesitan un "libro" o equivalente: alquimista (libro de fórmulas), caballero de la Muerte (espada rúnica), druida y cazador (ídolo; tótem si es cazador de las sombras), mago (libro de conjuros), paladín y sacerdote (libram), chamán (tótem maestro), brujo (grimorio).
+Copiar un conjuro nuevo: 2 horas y 50 po (o 2 puntos de infusión) por nivel; truco 1 hora y 25 po. Copiar de un libro propio a otro: 1 hora y 10 po por nivel.
+Variante: tatuajes de conjuros (el cuerpo es el libro; cada salvación contra muerte fallada puede destruir uno).
+(WoW 5e)
+
+@potenciar_conjuro | Magia | Potenciar conjuros (lanzar a nivel superior)
+Puedes lanzar un conjuro de nivel bajo como si fuera de nivel superior pagando más maná, siempre que tu nivel de lanzador te dé acceso a ese nivel. Normalmente cada nivel extra cuesta 1 punto de maná más.
+(WoW 5e)
+
+@conjuros_favoritos | Magia | Conjuros favoritos
+Algunos rasgos y objetos convierten un conjuro en favorito: cuesta 2 de maná menos (mínimo 0).
+(WoW 5e)
+
+@recuperar_mana | Magia | Recuperar maná
+Descanso: recuperas maná igual a tu modificador de lanzamiento por cada hora sin lanzar conjuros, y lo mismo por cada descanso corto. Un descanso largo (noche completa) lo restaura todo.
+Invocaciones de clase (Invocación del mago, Plegaria desesperada del sacerdote...) restauran maná; salvo que se diga otra cosa, solo una restauración activa por hora.
+Fuentes de poder: a 9 m de una intersección de líneas ley, pozo de la luna o fuente de maná, la regeneración por hora aumenta un 50% (mínimo +1).
+Variantes de descanso: Heroísmo épico (recuperas cada 5 minutos y todo tras 1 hora) y Realismo crudo (cada 4 horas sin lanzar).
+(WoW 5e)
+
+@extraer_mana | Magia | Extraer maná
+Con una acción bebes una poción de maná, bebes de una fuente de maná, te bañas en un pozo de la luna o usas un conjuro especial: recuperas lo mismo que en 1 hora de descanso, o lo que indique la fuente (p. ej., Transfusión de vida del brujo).
+(WoW 5e)
+
+@sifon_mana | Magia | Sifón de maná (vampirismo)
+Variante mal vista de extraer maná: tocando a otra criatura, cada acción recuperas lo mismo que con extraer maná y ella pierde el doble mientras tenga maná.
+El objetivo debe estar indefenso, ser voluntario o llevar muerto como mucho 1 hora; si está indefenso pero vivo, enfrenta tiradas de salvación de Aguante. No se puede sifonar a la misma criatura más de una vez cada 24 horas. Puede tener efectos corruptores (adicción, marcas; con demonios, influencia vil).
+(WoW 5e)
+
+@lanzar_sin_mana | Magia | Lanzar sin maná
+Puedes intentar lanzar un conjuro sin maná suficiente: salvación de Aguante CD 20 + nivel del conjuro, con un penalizador igual a la mitad del maná que tengas por debajo de 0.
+Éxito: el conjuro se lanza y el coste se resta igualmente (la reserva puede quedar en negativo). Fallo: sumas 1 nivel de Cansancio, que solo desaparece cuando vuelves a tener el maná al máximo.
+(WoW 5e)
+
+@abstinencia | Magia | Abstinencia de magia arcana
+Regla opcional: la magia arcana (y la vil) es adictiva. Un adicto debe meditar 30 minutos al día (automático con Espíritu 11+, si no salvación de Espíritu CD 10); si no, tiene desventaja en las salvaciones contra magia, los conjuros con tirada de ataque tienen ventaja contra él y su maná máximo baja 1 punto.
+Recuperar maná de forma activa (fuentes, pociones, sifón) elimina las penalizaciones y suspende la abstinencia tantos días como su modificador por Aguante. Con maná máximo 0 se convierte en un "desdichado" adicto al maná.
+(WoW 5e)
+
+@conjuros_renombrados | Magia | Conjuros renombrados
+Proyectil mágico → Misiles arcanos; Rayo de escarcha → Descarga de Escarcha; Llama sagrada → Castigo; Bola de fuego de explosión retardada → Piroexplosión (modificado); Recipiente mágico → Posesión (modificado); Espada de Mordenkainen → Espada arcana.
+Los conjuros con nombre de su inventor lo pierden (Mano de Bigby → Mano; Tentáculos negros de Evard → Tentáculos negros).
+(WoW 5e)
+
+@ilusiones | Magia | Ilusiones
+Una ilusión situada en un lugar es insustancial e ingrávida, pero parece afectada por el entorno (proyecta sombras, el viento la mueve, el sonido hace eco) salvo que el efecto diga otra cosa.
+
+@sintonizacion | Magia | Sintonización
+Algunos objetos mágicos requieren un vínculo (durante un descanso corto) antes de usar sus propiedades. Máximo 3 objetos sintonizados a la vez.
+En WoW 5e existen además los objetos de sintonización mayor (máximo uno), que escalan con tu nivel (ver "Infusión").
+(WoW 5e)
+
+@maldiciones | Magia | Maldiciones
+El efecto que impone la maldición define lo que hace. Se eliminan con levantar maldición, restablecimiento mayor u otra magia que lo especifique.
+
+@telepatia | Magia | Telepatía
+Comunicación mental con una criatura dentro del alcance; no hace falta idioma común, pero la otra debe entender al menos un idioma. No requiere verla ni acción para iniciar o terminar. Se corta si alguno queda Incapacitado, sale del alcance o el telépata contacta con otra criatura.
+
+@cambio_forma | Magia | Cambio de forma
+El efecto (Forma salvaje, polimorfar...) indica lo que ocurre. Salvo que diga lo contrario, estados, conjuros y maldiciones se mantienen entre formas. Si mueres, recuperas tu forma verdadera.
+
+@efecto_magico | Magia | Efecto mágico
+Un efecto es mágico si lo crea un conjuro, un objeto mágico o un fenómeno que una regla etiquete como mágico.
+
+# ===================== DESCANSO Y SALUD =====================
+
+@puntos_golpe | Descanso y salud | Puntos de golpe (pg)
+Miden lo difícil que es matar o destruir algo. El daño los reduce y la curación los restaura; nunca superan el máximo ni bajan de 0. La curación por encima del máximo se pierde.
+
+@pg_temporales | Descanso y salud | Puntos de golpe temporales
+Se pierden primero al recibir daño. No se suman entre sí: si recibes más, eliges entre los que tenías o los nuevos.
+No son pg ni curación (no te despiertan si estás a 0 pg). Duran hasta agotarse o hasta un descanso largo.
+
+@dados_golpe | Descanso y salud | Dados de puntos de golpe
+Durante un descanso corto puedes gastar dados de golpe: tira cada dado + modificador por Aguante (mínimo 1) y recupera ese total. Todos se recuperan con un descanso largo.
+
+@descanso_corto | Descanso y salud | Descanso corto
+1 hora sin actividad extenuante (leer, charlar, comer, montar guardia). Requiere al menos 1 pg.
+Beneficios: gastar dados de golpe y recargar rasgos de descanso corto. En WoW 5e también recuperas maná igual a tu modificador de lanzamiento y vuelves a poder lanzar conjuros de nivel 7-9.
+Se interrumpe (sin beneficio) si se tira iniciativa, se lanza un conjuro que no sea truco o se sufre daño.
+(WoW 5e)
+
+@descanso_largo | Descanso y salud | Descanso largo
+Al menos 8 horas: 6 de sueño (Inconsciente) y máximo 2 de actividad ligera. Requiere al menos 1 pg; no puedes empezar otro hasta 16 horas después.
+Beneficios: todos los pg y dados de golpe; pg máximos y características reducidas vuelven a la normalidad; −1 nivel de Cansancio; recargas rasgos. En WoW 5e recuperas todo el maná.
+Se interrumpe si se tira iniciativa, se lanza un conjuro que no sea truco, se sufre daño o hay 1 hora de esfuerzo físico. Si descansaste al menos 1 hora, obtienes un descanso corto; puedes reanudarlo con 1 hora extra por interrupción.
+(WoW 5e)
+
+@curacion | Descanso y salud | Curación
+Recuperar pg con magia, pociones o descansos. Los pg recuperados se suman a los actuales hasta el máximo. En WoW 5e, los conjuros de luz sagrada (y de sombra para no muertos) con [curación] pueden curar o dañar.
+(WoW 5e)
+
+@cero_pg | Descanso y salud | Caer a 0 puntos de golpe
+Un monstruo muere al llegar a 0 pg (el GM puede tratarlo como un personaje). Un personaje a 0 pg queda Inconsciente y hace tiradas de salvación contra muerte hasta recuperar pg o estabilizarse.
+
+@muerte_instantanea | Descanso y salud | Muerte instantánea
+Mueres si el daño te deja a 0 pg y el daño sobrante es igual o mayor que tus pg máximos (ej.: pg máx 12, te quedan 6 y recibes 18 → sobran 12 → muerte). También mueres si tus pg máximos llegan a 0.
+
+@salvacion_muerte | Descanso y salud | Tirada de salvación contra muerte
+Al empezar tu turno con 0 pg, tira 1d20 (sin modificadores): 10 o más es éxito; menos, fallo. Tres éxitos: estable. Tres fallos: mueres. Se reinician al recuperar pg o estabilizarte.
+1 natural = dos fallos. 20 natural = recuperas 1 pg.
+Daño estando a 0 pg = un fallo (dos si es crítico); si el daño es igual o mayor que tus pg máximos, mueres.
+
+@estabilizar | Descanso y salud | Estabilizar a una criatura
+Con la acción de ayudar y una prueba de Espíritu (Medicina) CD 10 estabilizas a una criatura a 0 pg. Estable: no hace salvaciones contra muerte pero sigue Inconsciente; recupera 1 pg tras 1d4 horas. Si recibe daño, deja de estar estable.
+
+@muerto | Descanso y salud | Muerto
+Una criatura muerta no tiene pg ni puede recuperarlos sin magia que la reviva. El alma puede negarse a volver. Vuelve con los estados, enfermedades y maldiciones que tuviera, 1 nivel de Cansancio menos, y sin sintonizaciones.
+
+@resurreccion | Descanso y salud | Resurrección
+En WoW 5e revivir es posible pero caro (los PNJ importantes suelen morir para siempre). Requisitos: cuerpo intacto para revivir y alzar a los muertos (no restauran miembros; sin cabeza, falla); alma libre (no atrapada ni animada como no muerto); voluntad de volver; componentes caros.
+Enfermedad de resurrección: −4 a ataques, salvaciones y pruebas de característica; se reduce en 1 por cada descanso largo.
+Los no muertos inteligentes (Renegados) pueden revivirse con los conjuros normales; resurrección potenciada a nivel 9 puede devolverlos a la vida.
+(WoW 5e)
+
+@inmortales | Descanso y salud | Inmortales y entes externos
+Celestiales, demonios, no muertos y feéricos no envejecen. Los entes externos (demonios, celestiales) solo mueren de verdad en su plano natal o si fueron traídos físicamente (portal, desplazamiento de plano); si no, se vuelven a formar. Por eso se suelen desterrar o encerrar. Los feéricos muertos renacen en el Sueño Esmeralda.
+(WoW 5e)
+
+# ===================== TÉRMINOS GENERALES =====================
+
+@clases_renombradas | Términos generales | Clases renombradas
+Equivalencias con D&D clásico: Clérigo → Sacerdote; Guerrero (Fighter) → Guerrero (Warrior); Explorador → Cazador; Hechicero → Brujo (el "brujo" de WoW es el hechicero del D&D clásico).
+Clases de WoW 5e: Alquimista, Caballero de la Muerte, Druida, Cazador, Mago, Monje, Paladín, Sacerdote, Pícaro, Chamán, Manitas (Tinker), Brujo y Guerrero.
+(WoW 5e)
+
+@rareza | Términos generales | Rareza de objetos
+Común, poco común, raro, épico (sustituye a "muy raro"), legendario y artefacto.
+(WoW 5e)
+
+@al_dia | Términos generales | Al día
+Algo usable "X veces al día" se recupera al terminar un descanso largo.
+
+@aliado_enemigo | Términos generales | Aliado y enemigo
+Aliado: miembro de tu grupo, amigo, quien lucha en tu bando o quien el GM designe. Enemigo: quien lucha contra ti, quiere perjudicarte o el GM designa.
+
+@actitud | Términos generales | Actitud
+Actitud inicial de un monstruo hacia un PJ: amistosa (ventaja en pruebas para influirle), indiferente (por defecto) u hostil (desventaja).
+
+@criatura | Términos generales | Criatura y tipo de criatura
+Todo ser del juego, incluidos los PJ. Tipos: aberración, autómata, bestia, celestial, cieno, dragón, elemental, feérico, gigante, humanoide, infernal, monstruosidad, muerto viviente y planta. No tienen reglas propias, pero otras reglas los usan.
+
+@tamano | Términos generales | Tamaño
+Diminuto, Pequeño, Mediano, Grande, Enorme, Gargantuesco. Determina el espacio en combate y los pg de los objetos. Ver "Tamaño y espacio".
+
+@monstruo_pnj | Términos generales | Monstruo y PNJ
+Monstruo: cualquier criatura que controle el GM, aunque sea bondadosa. PNJ: monstruo con nombre propio y personalidad.
+
+@valor_desafio | Términos generales | Valor de desafío (VD)
+Resume la amenaza de un monstruo para un grupo de cuatro personajes. VD superior al nivel del grupo: probablemente peligroso; inferior: poco amenazante. El número de PJ y las circunstancias pueden cambiarlo mucho.
+
+@puntos_experiencia | Términos generales | Puntos de experiencia (PX)
+Se ganan al superar desafíos y aventuras; al alcanzar ciertos umbrales, el personaje sube de nivel.
+
+@alineamiento | Términos generales | Alineamiento
+Combinación de moral (bueno, neutral, malvado) y actitud ante el orden (legal, neutral, caótico): nueve combinaciones (LB, NB, CB, LN, N, CN, LM, NM, CM).
+
+@objetivo | Términos generales | Objetivo
+Criatura u objeto al que apunta una tirada de ataque, que debe hacer una salvación o que recibe un efecto.
+
+@efectos_simultaneos | Términos generales | Efectos simultáneos
+Si varias cosas ocurren a la vez en un turno, quien juega ese turno (jugador o GM) decide el orden.
+
+@objeto | Términos generales | Objeto
+Cosa individual e inanimada. Las estructuras (edificios) se componen de varios objetos. Ver "Romper objetos".
+
+# ===================== WOW 5E =====================
+
+@wow_convenciones | WoW 5e | Conversión WoW 5e: resumen
+Características renombradas: Destreza → Agilidad, Sabiduría → Espíritu, Constitución → Aguante.
+Magia con maná y conjuros preparados en lugar de espacios de conjuro. Nuevos tipos de daño (arcano, sagrado, sombra, vil, conmoción). Lo etéreo pasa a ser incorpóreo. Rareza "muy raro" pasa a "épico".
+Clases renombradas: Sacerdote, Guerrero, Cazador, Brujo (ver "Clases renombradas").
+(WoW 5e)
+
+@locura | WoW 5e | Locura (susurros de los Dioses Antiguos)
+Regla opcional. Ante una prueba de cordura: salvación de Espíritu o Carisma (CD 10 menor, 15 moderada, 20 grave) o sumas 1 nivel de locura.
+Niveles: 1 desventaja en pruebas de característica; 2 confuso 1 minuto cada 24 h; 3 desventaja en ataques y salvaciones; 4 pg máximos a la mitad (con maná: pg y maná máximos −1/4); 5 confuso 1 hora cada 24 h; 6 locura irrecuperable.
+Mecanismo de afrontamiento (d12, actúa como defecto): mientras lo respetes ignoras un nivel y puedes recuperar 1 nivel por descanso largo tras 24 h fiel a él. Los no sentientes son inmunes.
+(WoW 5e)
+
+@lanzamiento_cabala | WoW 5e | Lanzamiento en cábala
+Regla opcional: lanzadores de la misma clase (o derivadas) se unen; entrar cuesta el movimiento y se tratan como canalizando. El líder elige el conjuro y todos pagan sus recursos.
+Miembros 3 / 7 / 13 / 42 / 101 → conjuro potenciado +1 / +2 / +3 / +4 / +5 niveles (máximo nivel 9). El conjuro debe estar a 2 niveles como mucho del que puede lanzar el miembro menos hábil.
+El líder hace Inteligencia (Conocimiento arcano) CD 10 (15 si mezcla tradiciones). Al terminar, cada miembro hace una salvación de Aguante CD 10 o suma 1 nivel de Cansancio. En lugar de potenciar se pueden aplicar metamagias.
+(WoW 5e)
+
+@fabricacion | WoW 5e | Fabricación
+Requiere tiempo, materiales por la mitad del precio, competencia con la herramienta y una prueba si el GM la pide.
+Complejidad: muy simple 10 min CD 7; simple (arma sencilla) 1 hora CD 10; moderada (arma marcial, armadura ligera) 1 día CD 13; compleja (armadura media) 1 semana CD 16; muy compleja (armadura pesada, autómata) 2 semanas CD 19. Superar la CD por 10 o más reduce el tiempo a la mitad.
+Precio base por rareza (consumibles): común 20 po, poco común 80, raro 320, épico 1.280, legendario 5.120, artefacto 20.480. Objetos de uso ×10; objetos infundidos y criaturas ×25.
+Descubrir fórmulas nuevas: 2 semanas y 50 po por nivel de conjuro (o 1 semana / 75 po por grado de rareza del aparato).
+(WoW 5e)
+
+@infusion | WoW 5e | Infusión y sintonización mayor
+Infusión: crear objetos mágicos con polvo de infusión y una fórmula (matriz). Requiere competencia con el kit de infusión (4+ niveles de lanzador e Inteligencia 15, o la dote Infusionista). Complejidad según rareza: común muy simple, poco común simple, raro moderada, épico compleja, legendario y artefacto muy compleja.
+Sintonización mayor: solo un objeto a la vez; parece poco común hasta sintonizarse y crece con el nivel del portador: nivel 1 arma +1; nivel 5 (raro) arma +2 o armadura +1; nivel 11 (épico) arma +3 o armadura +2; nivel 17 (legendario) armadura +3.
+Materiales especiales (arcanita, hierro vil, mitril, saronita...) dan CA, pg y resistencias propias.
+(WoW 5e)
+
+@llamada | WoW 5e | Llamada, conjuración y vinculación
+Llamada: súplica mental a un poder (Legión Ardiente, Aspectos, Luz Sagrada, Rey Exánime, espíritus, Vacío, loa, dioses salvajes...). Quien responde, normalmente un siervo, recibe un fragmento de tu nombre y puede mentir sobre su lealtad. Puede enviar una proyección intangible (vuela 9 m, aparece a 27 m, solo tú la oyes); despedirla requiere una salvación de Carisma CD 10 (o 8 + competencia + Carisma de la criatura si se resiste).
+Vinculación extraplanar: conocer el nombre, preparar conjurar y vincular, lanzar vincular (el objetivo debe fallar la salvación) y negociar los términos.
+(WoW 5e)
+
+@nombres_verdaderos | WoW 5e | Nombres verdaderos
+Aprender el nombre verdadero de una criatura exige 30 días de investigación por punto de VD (mitad si es sociable, doble si es reclusiva), a 1 po al día más gastos.
+Usarlo (pronunciándolo) permite, entre otros: pg temporales al conjurarla (2 × VD), imponerle desventaja en salvaciones contra tus conjuros, protección como santuario 24 horas, rebajar una inmunidad a resistencia o eliminar una resistencia, o quitarle una inmunidad a estados.
+(WoW 5e)
+
+@juramentos | WoW 5e | Juramentos y juramentos de sangre
+Promesas de lealtad hechas ante un representante divino o de los espíritus. Romper voluntariamente un juramento sincero puede maldecir al que lo hizo (como imponer maldición).
+Si te obligan a actuar contra tu juramento, obtienes ventaja en una tirada d20 para resistirte, una vez por descanso corto.
+(WoW 5e)
+
+@reentrenar | WoW 5e | Reentrenamiento
+Cambiar una clase o un rasgo de clase elegido (estilo de combate, patente del manitas...) cuesta 7 días y 25 po por nivel de la clase afectada.
+(WoW 5e)

@@ -1,0 +1,15 @@
+# compilaciones y paquetes
+/build/
+/dist/
+# dependencias descargadas (CMake descarga raylib si falta external/raylib)
+/external/
+# material de terceros pesado o con derechos (no se redistribuye)
+/terceros/
+/manuales/*.pdf
+# datos de usuario creados al probar (en la raíz del proyecto)
+/campanas/
+/personajes/
+/retratos/
+/config.txt
+__pycache__/
+*.pyc
